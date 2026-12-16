@@ -33,6 +33,7 @@ If an existing screen feels off, check type, spacing, and information hierarchy 
 - [Design improvement tips](guides/design-tips.md)
 - [Completion checklist](guides/checklist.md)
 - [Comparison of six reference sites](resources/sites.md)
+- [Open-source animation repositories for AI agents](resources/animation-repos.md)
 - [Sources, scope of verification, and how to update](resources/sources.md)
 - [Landing page example](examples/landing-page.md)
 - [Work brief template](examples/brief-template.md)
