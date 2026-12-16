@@ -3,180 +3,358 @@
     "id": "01",
     "title": "Write a project brief",
     "group": "Start",
-    "path": "prompts/01-project-brief.md"
+    "path": "prompts/01-project-brief.md",
+    "mode": "analyze",
+    "inputs": [
+      "Service",
+      "Target users",
+      "Target screen",
+      "Most important action",
+      "Keep as is"
+    ]
   },
   {
     "id": "02",
     "title": "Audit the current screen",
     "group": "Start",
-    "path": "prompts/02-design-audit.md"
+    "path": "prompts/02-design-audit.md",
+    "mode": "analyze",
+    "inputs": [
+      "Target",
+      "Core user task"
+    ]
   },
   {
     "id": "03",
     "title": "Extract principles from a reference",
     "group": "Start",
-    "path": "prompts/03-reference-analysis.md"
+    "path": "prompts/03-reference-analysis.md",
+    "mode": "analyze",
+    "inputs": [
+      "Reference",
+      "Current screen",
+      "What I want to borrow"
+    ]
   },
   {
     "id": "04",
     "title": "Compare two visual directions",
     "group": "Start",
-    "path": "prompts/04-visual-direction.md"
+    "path": "prompts/04-visual-direction.md",
+    "mode": "analyze",
+    "inputs": [
+      "Brief",
+      "Reference",
+      "Brand constraints"
+    ]
   },
   {
     "id": "05",
     "title": "Consolidate design tokens",
     "group": "Foundations",
-    "path": "prompts/05-design-tokens.md"
+    "path": "prompts/05-design-tokens.md",
+    "mode": "change",
+    "inputs": [
+      "Target code",
+      "Reference screen"
+    ]
   },
   {
     "id": "06",
     "title": "Improve typography",
     "group": "Foundations",
-    "path": "prompts/06-typography.md"
+    "path": "prompts/06-typography.md",
+    "mode": "change",
+    "inputs": [
+      "Target screen",
+      "Language",
+      "Brand typeface"
+    ]
   },
   {
     "id": "07",
     "title": "Improve spacing and alignment",
     "group": "Foundations",
-    "path": "prompts/07-spacing-layout.md"
+    "path": "prompts/07-spacing-layout.md",
+    "mode": "change",
+    "inputs": [
+      "Target",
+      "Content density"
+    ]
   },
   {
     "id": "08",
     "title": "Clean up color and surfaces",
     "group": "Foundations",
-    "path": "prompts/08-color-surface.md"
+    "path": "prompts/08-color-surface.md",
+    "mode": "change",
+    "inputs": [
+      "Target",
+      "Brand colors",
+      "Supported modes"
+    ]
   },
   {
     "id": "09",
     "title": "Improve the hero message and layout",
     "group": "Screens",
-    "path": "prompts/09-hero.md"
+    "path": "prompts/09-hero.md",
+    "mode": "change",
+    "inputs": [
+      "Product description",
+      "Target users",
+      "Key action",
+      "Current hero",
+      "Evidence available"
+    ]
   },
   {
     "id": "10",
     "title": "Improve CTA wording and placement",
     "group": "Screens",
-    "path": "prompts/10-cta.md"
+    "path": "prompts/10-cta.md",
+    "mode": "change",
+    "inputs": [
+      "Target area",
+      "What happens when the button is pressed",
+      "Why a user might hesitate"
+    ]
   },
   {
     "id": "11",
     "title": "Improve the pricing comparison",
     "group": "Screens",
-    "path": "prompts/11-pricing.md"
+    "path": "prompts/11-pricing.md",
+    "mode": "change",
+    "inputs": [
+      "Confirmed prices and included features",
+      "Billing periods and tax terms",
+      "Current section"
+    ]
   },
   {
     "id": "12",
     "title": "Improve forms and sign-up flow",
     "group": "Screens",
-    "path": "prompts/12-forms.md"
+    "path": "prompts/12-forms.md",
+    "mode": "change",
+    "inputs": [
+      "Form",
+      "Required inputs and why",
+      "What submitting does"
+    ]
   },
   {
     "id": "13",
     "title": "Improve footer information architecture",
     "group": "Screens",
-    "path": "prompts/13-footer.md"
+    "path": "prompts/13-footer.md",
+    "mode": "change",
+    "inputs": [
+      "Current footer",
+      "Links that really exist",
+      "What users look for at the bottom"
+    ]
   },
   {
     "id": "14",
     "title": "Improve navigation",
     "group": "Screens",
-    "path": "prompts/14-navigation.md"
+    "path": "prompts/14-navigation.md",
+    "mode": "change",
+    "inputs": [
+      "Target",
+      "Main destinations",
+      "Core task"
+    ]
   },
   {
     "id": "15",
     "title": "Handle mobile and long content",
     "group": "Implementation",
-    "path": "prompts/15-responsive.md"
+    "path": "prompts/15-responsive.md",
+    "mode": "change",
+    "inputs": [
+      "Target screen",
+      "Main devices"
+    ]
   },
   {
     "id": "16",
     "title": "Loading, empty, error, and success states",
     "group": "Implementation",
-    "path": "prompts/16-ui-states.md"
+    "path": "prompts/16-ui-states.md",
+    "mode": "change",
+    "inputs": [
+      "Feature",
+      "Data and API states"
+    ]
   },
   {
     "id": "17",
     "title": "Clean up UI copy",
     "group": "Implementation",
-    "path": "prompts/17-ux-copy.md"
+    "path": "prompts/17-ux-copy.md",
+    "mode": "change",
+    "inputs": [
+      "Target copy",
+      "Audience",
+      "Tone"
+    ]
   },
   {
     "id": "18",
     "title": "Clean up images and icons",
     "group": "Implementation",
-    "path": "prompts/18-imagery.md"
+    "path": "prompts/18-imagery.md",
+    "mode": "change",
+    "inputs": [
+      "Target screen",
+      "Available assets",
+      "Purpose of the images"
+    ]
   },
   {
     "id": "19",
     "title": "Add small motion",
     "group": "Motion",
-    "path": "prompts/19-micro-interactions.md"
+    "path": "prompts/19-micro-interactions.md",
+    "mode": "change",
+    "inputs": [
+      "Target interaction",
+      "State change the user must notice",
+      "Reference clip or storyboard"
+    ]
   },
   {
     "id": "20",
     "title": "Decide on scroll and 3D effects",
     "group": "Motion",
-    "path": "prompts/20-cinematic-motion.md"
+    "path": "prompts/20-cinematic-motion.md",
+    "mode": "change",
+    "inputs": [
+      "Purpose of the screen",
+      "Proposed effect",
+      "Supported devices and performance limits"
+    ]
   },
   {
     "id": "21",
     "title": "Check and fix accessibility",
     "group": "Review",
-    "path": "prompts/21-accessibility.md"
+    "path": "prompts/21-accessibility.md",
+    "mode": "change",
+    "inputs": [
+      "Target",
+      "Key user flow"
+    ]
   },
   {
     "id": "22",
     "title": "Check the performance impact of design changes",
     "group": "Review",
-    "path": "prompts/22-performance.md"
+    "path": "prompts/22-performance.md",
+    "mode": "change",
+    "inputs": [
+      "Target route",
+      "Recent design changes",
+      "Measurement environment"
+    ]
   },
   {
     "id": "23",
     "title": "Review before and after",
     "group": "Review",
-    "path": "prompts/23-before-after-review.md"
+    "path": "prompts/23-before-after-review.md",
+    "mode": "analyze",
+    "inputs": [
+      "Before material",
+      "After screen",
+      "Success criteria"
+    ]
   },
   {
     "id": "24",
     "title": "Final polish",
     "group": "Review",
-    "path": "prompts/24-final-polish.md"
+    "path": "prompts/24-final-polish.md",
+    "mode": "change",
+    "inputs": [
+      "Target screen",
+      "Direction already approved"
+    ]
   },
   {
     "id": "25",
     "title": "Apply a MotionSites design to existing code",
     "group": "Tools",
-    "path": "prompts/25-motionsites-workflow.md"
+    "path": "prompts/25-motionsites-workflow.md",
+    "mode": "change",
+    "inputs": [
+      "Design, prompt, or source I am legitimately entitled to use",
+      "My project",
+      "Scope to bring in"
+    ]
   },
   {
     "id": "26",
     "title": "Brief for editing in MotionSites Studio",
     "group": "Tools",
-    "path": "prompts/26-studio-customization.md"
+    "path": "prompts/26-studio-customization.md",
+    "mode": "change",
+    "inputs": [
+      "Chosen design",
+      "Brand",
+      "Real product information and assets",
+      "Layout to keep"
+    ]
   },
   {
     "id": "27",
     "title": "Apply a CTA Gallery example",
     "group": "Tools",
-    "path": "prompts/27-cta-gallery-workflow.md"
+    "path": "prompts/27-cta-gallery-workflow.md",
+    "mode": "change",
+    "inputs": [
+      "Chosen CTA example",
+      "Actual behavior",
+      "Current area"
+    ]
   },
   {
     "id": "28",
     "title": "Choose and apply a Fontshare font",
     "group": "Tools",
-    "path": "prompts/28-fontshare-workflow.md"
+    "path": "prompts/28-fontshare-workflow.md",
+    "mode": "change",
+    "inputs": [
+      "Candidates",
+      "Real sentences",
+      "Project"
+    ]
   },
   {
     "id": "29",
     "title": "Apply a Footer Design example",
     "group": "Tools",
-    "path": "prompts/29-footer-gallery-workflow.md"
+    "path": "prompts/29-footer-gallery-workflow.md",
+    "mode": "change",
+    "inputs": [
+      "Chosen example",
+      "Real link list",
+      "Brand and page mood"
+    ]
   },
   {
     "id": "30",
     "title": "Analyze and reproduce a 60fps motion",
     "group": "Tools",
-    "path": "prompts/30-60fps-workflow.md"
+    "path": "prompts/30-60fps-workflow.md",
+    "mode": "change",
+    "inputs": [
+      "Reference clip or storyboard",
+      "Implementation environment",
+      "Target interaction"
+    ]
   }
 ]

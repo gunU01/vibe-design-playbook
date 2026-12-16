@@ -52,6 +52,7 @@ actual = {str(p.relative_to(ROOT)) for p in (ROOT / 'prompts').glob('[0-9][0-9]-
 if set(paths) != actual:
     errors.append('Prompt catalog and files differ')
 index = (ROOT / 'prompts/README.md').read_text(encoding='utf-8')
+agents = (ROOT / 'AGENTS.md').read_text(encoding='utf-8')
 for item in catalog:
     path = ROOT / item['path']
     if not path.is_file():
@@ -63,6 +64,13 @@ for item in catalog:
     for required in ('{{', 'Done when:', 'Common rules:', '```text'):
         if required not in body:
             errors.append(f'Prompt missing {required}: {item["path"]}')
+    if item.get('mode') not in ('analyze', 'change'):
+        errors.append(f'Bad mode in catalog: {item["path"]}')
+    fields = [line.split(':', 1)[0] for line in body.splitlines() if '{{' in line and ':' in line.split('{{')[0]]
+    if item.get('inputs') != fields:
+        errors.append(f'Catalog inputs differ: {item["path"]}')
+    if f']({item["path"]}) | {item.get("mode")} |' not in agents:
+        errors.append(f'Prompt missing from AGENTS.md or mode differs: {item["path"]}')
     if f']({path.name})' not in index:
         errors.append(f'Prompt missing from index: {item["path"]}')
 if errors:

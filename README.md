@@ -5,6 +5,10 @@ It collects **30 original prompts** you can paste into Claude Code or Codex, des
 
 This repository is not a dump of paid prompts from MotionSites or any other service. It summarizes publicly available service descriptions with sources, and the prompts were written separately for real design edits. It is not affiliated with any of the services it mentions.
 
+## For AI agents
+
+Point your agent at [AGENTS.md](AGENTS.md). It routes each task to a single prompt file. [prompts/catalog.json](prompts/catalog.json) lists every prompt with its mode and inputs.
+
 ## Quick start
 
 1. Fill in the inputs of the [work brief](prompts/01-project-brief.md).
