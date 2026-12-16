@@ -2,6 +2,8 @@
 
 Group: Implementation · Original reusable prompt
 
+Example code: [15-responsive](../examples/code/15-responsive.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

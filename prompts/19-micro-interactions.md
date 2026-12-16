@@ -2,6 +2,8 @@
 
 Group: Motion · Original reusable prompt
 
+Example code: [19-micro-interactions](../examples/code/19-micro-interactions.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

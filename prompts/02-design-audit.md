@@ -2,6 +2,8 @@
 
 Group: Start · Original reusable prompt
 
+Example code: [02-design-audit](../examples/code/02-design-audit.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

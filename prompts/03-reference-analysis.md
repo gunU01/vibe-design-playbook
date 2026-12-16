@@ -2,6 +2,8 @@
 
 Group: Start · Original reusable prompt
 
+Example code: [03-reference-analysis](../examples/code/03-reference-analysis.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

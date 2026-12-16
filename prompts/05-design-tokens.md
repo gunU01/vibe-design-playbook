@@ -2,6 +2,8 @@
 
 Group: Foundations · Original reusable prompt
 
+Example code: [05-design-tokens](../examples/code/05-design-tokens.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

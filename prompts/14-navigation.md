@@ -2,6 +2,8 @@
 
 Group: Screens · Original reusable prompt
 
+Example code: [14-navigation](../examples/code/14-navigation.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

@@ -2,6 +2,8 @@
 
 Group: Screens · Original reusable prompt
 
+Example code: [12-forms](../examples/code/12-forms.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

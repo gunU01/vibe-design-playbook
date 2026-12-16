@@ -2,6 +2,8 @@
 
 Group: Screens · Original reusable prompt
 
+Example code: [13-footer](../examples/code/13-footer.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

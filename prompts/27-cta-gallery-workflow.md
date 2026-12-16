@@ -2,6 +2,8 @@
 
 Group: Tools · Original reusable prompt
 
+Example code: [27-cta-gallery-workflow](../examples/code/27-cta-gallery-workflow.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

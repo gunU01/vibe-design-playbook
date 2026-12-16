@@ -2,6 +2,8 @@
 
 Group: Review · Original reusable prompt
 
+Example code: [23-before-after-review](../examples/code/23-before-after-review.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

@@ -59,6 +59,8 @@ for item in catalog:
         errors.append(f'Missing prompt: {item["path"]}')
         continue
     body = path.read_text(encoding='utf-8')
+    if f'](../examples/code/{path.name})' not in body:
+        errors.append(f'Prompt missing example link: {item["path"]}')
     if not body.startswith(f'# {item["id"]}. {item["title"]}\n'):
         errors.append(f'Prompt title differs: {item["path"]}')
     for required in ('{{', 'Done when:', 'Common rules:', '```text'):

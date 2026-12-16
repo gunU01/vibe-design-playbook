@@ -1,7 +1,7 @@
 # Vibe Design Playbook
 
 Prompts and working guides for polishing web and app screens that were built with AI.
-It collects **30 original prompts** you can paste into Claude Code or Codex, design improvement tips, a review checklist, and notes on how to use six reference sites.
+It collects **30 original prompts** you can paste into Claude Code or Codex, example code for each, design improvement tips, a review checklist, and notes on how to use six reference sites.
 
 This repository is not a dump of paid prompts from MotionSites or any other service. It summarizes publicly available service descriptions with sources, and the prompts were written separately for real design edits. It is not affiliated with any of the services it mentions.
 
@@ -33,6 +33,8 @@ If an existing screen feels off, check type, spacing, and information hierarchy 
 ## Contents
 
 - [All 30 prompts](prompts/README.md)
+- [Example code for every prompt](examples/code/README.md)
+- [Openly licensed third-party prompt originals](third-party/README.md)
 - [Workflow and tool usage](guides/workflow.md)
 - [Design improvement tips](guides/design-tips.md)
 - [Completion checklist](guides/checklist.md)
@@ -78,4 +80,4 @@ A new prompt should state its inputs, its scope, and a done-when line, and keep 
 
 ## License
 
-The original prompts and guides in this repository are released under the [MIT License](LICENSE). Names, brands, paid content, and assets of third-party services remain with their owners; see [NOTICE](NOTICE.md).
+The original prompts and guides in this repository are released under the [MIT License](LICENSE). Files in [third-party](third-party/README.md) keep their own licenses. Names, brands, paid content, and assets of third-party services remain with their owners; see [NOTICE](NOTICE.md).

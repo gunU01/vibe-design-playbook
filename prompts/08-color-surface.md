@@ -2,6 +2,8 @@
 
 Group: Foundations · Original reusable prompt
 
+Example code: [08-color-surface](../examples/code/08-color-surface.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

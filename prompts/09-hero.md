@@ -2,6 +2,8 @@
 
 Group: Screens · Original reusable prompt
 
+Example code: [09-hero](../examples/code/09-hero.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

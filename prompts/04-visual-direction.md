@@ -2,6 +2,8 @@
 
 Group: Start · Original reusable prompt
 
+Example code: [04-visual-direction](../examples/code/04-visual-direction.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

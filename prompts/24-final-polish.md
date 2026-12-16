@@ -2,6 +2,8 @@
 
 Group: Review · Original reusable prompt
 
+Example code: [24-final-polish](../examples/code/24-final-polish.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

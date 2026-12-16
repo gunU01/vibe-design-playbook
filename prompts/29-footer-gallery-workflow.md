@@ -2,6 +2,8 @@
 
 Group: Tools · Original reusable prompt
 
+Example code: [29-footer-gallery-workflow](../examples/code/29-footer-gallery-workflow.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

@@ -2,6 +2,8 @@
 
 Group: Screens · Original reusable prompt
 
+Example code: [10-cta](../examples/code/10-cta.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text

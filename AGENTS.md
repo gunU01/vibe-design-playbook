@@ -51,6 +51,8 @@ If several rows match, run one at a time. If none is clear, start with 02.
 
 | Need | File |
 | --- | --- |
+| Example code for a prompt | [examples/code/](examples/code/README.md), same file name as the prompt |
+| Third-party originals (reference only) | [third-party/](third-party/README.md) |
 | Order of a full redesign | [guides/workflow.md](guides/workflow.md) |
 | Final check of a screen | [guides/checklist.md](guides/checklist.md) |
 | Animation or video library | [resources/animation-repos.md](resources/animation-repos.md) |
@@ -58,6 +60,6 @@ If several rows match, run one at a time. If none is clear, start with 02.
 
 ## Editing this repository
 
-- A new or renamed prompt needs updates to the file, [prompts/catalog.json](prompts/catalog.json), [prompts/README.md](prompts/README.md), and the routing table above.
+- A new or renamed prompt needs updates to the file, its example in `examples/code/`, [prompts/catalog.json](prompts/catalog.json), [prompts/README.md](prompts/README.md), and the routing table above.
 - Run `python3 scripts/check_docs.py` before committing.
 - Do not commit paid originals, clips, screenshots, or font files without confirmed terms of use.

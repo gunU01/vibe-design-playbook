@@ -2,6 +2,8 @@
 
 Group: Implementation · Original reusable prompt
 
+Example code: [16-ui-states](../examples/code/16-ui-states.md)
+
 Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
