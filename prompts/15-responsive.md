@@ -1,25 +1,25 @@
-# 15. 모바일과 긴 콘텐츠 대응
+# 15. Handle mobile and long content
 
-분류: 구현 · 직접 작성한 재사용 프롬프트
+Group: Implementation · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-대상 화면: {{화면}}
-주로 쓰는 기기: {{기기}}
+Target screen: {{screen}}
+Main devices: {{devices}}
 
-현재 화면의 반응형 동작을 고쳐줘.
-1. 콘텐츠가 깨지는 지점에 맞춰 레이아웃 전환을 정해줘.
-2. 360px·390px·768px·1440px 너비를 시작점으로 확인하고 필요한 중간 폭도 봐줘.
-3. 긴 제목·긴 URL·두 배 분량의 본문·이미지 누락·200% 텍스트 확대를 확인해줘.
-4. 모바일에서 중요한 내용을 단순히 숨기기 전에 재배치를 검토해줘.
-완료 기준: 불필요한 가로 스크롤·텍스트 잘림·버튼 겹침이 없음. 표처럼 가로 탐색이 필요한 콘텐츠는 이유와 조작 방법을 밝혀줘.
+Fix the responsive behavior of the current screen.
+1. Choose layout switch points where the content actually breaks.
+2. Check 360px, 390px, 768px, and 1440px as starting points, plus any intermediate widths that matter.
+3. Check long headings, long URLs, twice the body text, missing images, and 200% text zoom.
+4. Before simply hiding important content on mobile, consider rearranging it.
+Done when: no unnecessary horizontal scroll, clipped text, or overlapping buttons. If content such as a table needs horizontal navigation, say why and how to operate it.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

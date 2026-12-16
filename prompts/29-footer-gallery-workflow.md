@@ -1,26 +1,26 @@
-# 29. Footer Design 사례를 적용하기
+# 29. Apply a Footer Design example
 
-분류: 도구 · 직접 작성한 재사용 프롬프트
+Group: Tools · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-선택한 사례: {{URL·첨부}}
-실제 링크 목록: {{목록}}
-브랜드와 페이지 분위기: {{정보}}
+Chosen example: {{URL or attachment}}
+Real link list: {{list}}
+Brand and page mood: {{information}}
 
-사례에서 링크 그룹, 타이포그래피, 여백의 원칙을 추출해 푸터에 적용해줘.
-1. 내 링크 수와 콘텐츠 길이에 사례 구조가 맞는지 검토해줘.
-2. 서비스·지원·법적 정보처럼 이해 가능한 그룹으로 묶어줘.
-3. 사례의 큰 글자·애니메이션이 필요하지 않으면 생략해줘.
-4. 링크 목적지와 모바일 읽기 순서·포커스 표시를 확인해줘.
-완료 기준: 푸터가 본문과 같은 시각 규칙을 쓰며 필요한 목적지를 찾기 쉬움. 원본 이미지·브랜드·코드를 사용 권한 없이 복제하지 마.
+Extract the link grouping, typography, and spacing principles from the example and apply them to the footer.
+1. Check whether the example's structure fits the number of links and the length of my content.
+2. Group links into understandable groups such as service, support, and legal.
+3. Leave out the example's large type or animation if it is not needed.
+4. Check link destinations, reading order on mobile, and focus visibility.
+Done when: the footer follows the same visual rules as the page body and the needed destinations are easy to find. Do not copy the original's images, brand, or code without permission to use them.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

@@ -1,26 +1,26 @@
-# 08. 색과 표면 정리
+# 08. Clean up color and surfaces
 
-분류: 기본 · 직접 작성한 재사용 프롬프트
+Group: Foundations · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-대상: {{화면}}
-브랜드 색: {{색}}
-지원 모드: {{라이트·다크·둘 다}}
+Target: {{screen}}
+Brand colors: {{colors}}
+Supported modes: {{light, dark, or both}}
 
-색의 역할을 줄이고 행동 우선순위를 명확하게 해줘.
-1. 배경·표면·텍스트·테두리·강조·상태 색을 분리해줘.
-2. 가장 중요한 행동이 보이도록 강조색 사용을 조정해줘.
-3. 선택·오류·성공을 색만으로 전달하지 말고 문구나 형태를 함께 사용해줘.
-4. 불필요한 그라데이션, 광택, 그림자는 목적을 확인한 뒤 줄여줘.
-완료 기준: 실제 조합의 대비를 측정해 보고하고 hover·focus·disabled도 구별됨. 지정되지 않은 다크 모드는 새로 만들지 마.
+Reduce the roles color plays and make the priority of actions clear.
+1. Separate background, surface, text, border, accent, and state colors.
+2. Adjust accent usage so the most important action stands out.
+3. Do not convey selected, error, or success by color alone; add wording or shape.
+4. Reduce unnecessary gradients, gloss, and shadows after confirming their purpose.
+Done when: contrast is measured on the actual color pairs and reported, and hover, focus, and disabled are distinguishable. Do not build a dark mode that was not requested.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

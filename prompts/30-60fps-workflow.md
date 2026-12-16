@@ -1,26 +1,26 @@
-# 30. 60fps 동작을 분석하고 재현
+# 30. Analyze and reproduce a 60fps motion
 
-분류: 도구 · 직접 작성한 재사용 프롬프트
+Group: Tools · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-참고 클립·스토리보드: {{URL·첨부}}
-구현 환경: {{웹·SwiftUI 등}}
-대상 상호작용: {{상호작용}}
+Reference clip or storyboard: {{URL or attachment}}
+Implementation environment: {{web, SwiftUI, etc.}}
+Target interaction: {{interaction}}
 
-참고 동작을 분석해 내 환경에서 필요한 부분을 재현해줘.
-1. 트리거, 시작 상태, 움직이는 요소, 종료 상태를 적어줘.
-2. 클립에서 확인한 사실과 추정한 타이밍·easing을 구분해줘.
-3. 빠른 반복 입력·취소·모션 감소 설정을 포함해 구현해줘.
-4. MCP가 연결돼 있고 이용 권한이 있으면 검색·분석 도구를 사용해줘. 없으면 제공 자료로 작업하고 한계를 밝혀줘.
-완료 기준: 실제 화면에서 비교하고 필요한 값을 조정함. SwiftUI 예제를 웹에서 그대로 쓸 수 있다고 가정하거나 클립을 저장소에 재배포하지 마.
+Analyze the reference motion and reproduce the parts I need in my environment.
+1. Write the trigger, start state, moving elements, and end state.
+2. Separate what you confirmed from the clip from the timing and easing you inferred.
+3. Implement it including rapid repeated input, cancellation, and reduced-motion settings.
+4. If an MCP is connected and I have access, use its search and analysis tools. If not, work from the material provided and state the limits.
+Done when: compared on the real screen and the needed values tuned. Do not assume a SwiftUI example can be used on the web as is, and do not redistribute the clip in the repository.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

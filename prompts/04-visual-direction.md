@@ -1,26 +1,26 @@
-# 04. 시각 방향 두 가지 비교
+# 04. Compare two visual directions
 
-분류: 시작 · 직접 작성한 재사용 프롬프트
+Group: Start · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-브리프: {{브리프}}
-참고 자료: {{첨부 또는 링크}}
-브랜드 제약: {{색·로고·서체}}
+Brief: {{brief}}
+Reference: {{attachments or links}}
+Brand constraints: {{colors, logo, typefaces}}
 
-같은 콘텐츠와 기능을 유지하는 시각 방향 두 가지를 제안해줘.
-1. 각 안의 글자 대비, 여백 밀도, 색 사용, 이미지 역할, 모션 수준을 구체적으로 적어줘.
-2. 어떤 사용자 과업에 더 맞는지 설명하고, 한 안을 추천해줘.
-3. 설명에만 쓰는 과장된 스타일 이름 대신 실제 화면에서 달라지는 점을 비교해줘.
-4. 선택을 검토할 수 있도록 대표 화면 하나의 구성안을 작성해줘.
-완료 기준: 같은 정보로 비교 가능한 두 안과 추천 근거. 서로 다른 사이트의 스타일을 무작위로 섞지 마. 구현은 하지 마.
+Propose two visual directions that keep the same content and features.
+1. For each, state the type contrast, spacing density, color use, role of imagery, and level of motion.
+2. Explain which user tasks each fits better, and recommend one.
+3. Compare what actually changes on screen, not inflated style names that only describe a mood.
+4. Write a composition for one representative screen so the choice can be reviewed.
+Done when: two directions that can be compared on the same information, plus the reason for your recommendation. Do not mix styles from unrelated sites at random. Do not implement anything.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

@@ -1,22 +1,22 @@
-# 작업 브리프 양식
+# Work brief template
 
-- 서비스와 실제 기능:
-- 대상 사용자:
-- 대상 화면 경로:
-- 가장 중요한 사용자 행동:
-- 유지해야 할 기능·문구·브랜드:
-- 실제 사용할 제목·본문·가격·이미지:
-- 현재 관찰한 문제:
-- 참고 사례 링크·첨부와 가져올 부분:
-- 변경할 범위:
-- 보류할 범위:
-- 지원 환경과 확인할 뷰포트:
-- 정상·로딩·빈 화면·오류·성공 재현 방법:
-- 완료 기준:
-- 확인하지 못한 정보:
+- Service and its real features:
+- Target users:
+- Target screen route:
+- Most important user action:
+- Features, copy, and brand to keep:
+- Real headings, body text, prices, and images to use:
+- Problems observed so far:
+- Reference links or attachments, and what to take from them:
+- Scope to change:
+- Scope to defer:
+- Supported environments and viewports to check:
+- How to reproduce normal, loading, empty, error, and success states:
+- Done when:
+- Information I could not confirm:
 
-작업 결과:
+Work result:
 
-| 바꾼 부분 | 이유 | 확인 방법 | 결과·남은 일 |
+| What changed | Why | How it was checked | Result and what is left |
 | --- | --- | --- | --- |
 | | | | |

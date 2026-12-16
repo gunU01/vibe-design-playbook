@@ -1,26 +1,26 @@
-# 12. 폼과 가입 흐름 개선
+# 12. Improve forms and sign-up flow
 
-분류: 화면 · 직접 작성한 재사용 프롬프트
+Group: Screens · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-폼: {{경로}}
-필수 입력과 이유: {{입력 목록}}
-제출 결과: {{실제 처리}}
+Form: {{path}}
+Required inputs and why: {{list of inputs}}
+What submitting does: {{actual handling}}
 
-입력부터 제출 완료까지 폼을 정리해줘.
-1. 필수·선택, label, 적절한 input type과 autocomplete를 확인해줘.
-2. placeholder에만 설명을 두지 말고 형식 안내와 오류를 해당 입력 가까이에 둬줘.
-3. 제출 중 중복 전송을 막고 실패해도 입력한 값을 가능한 한 유지해줘.
-4. 키보드와 스크린리더로 오류 위치·제출 결과를 알 수 있게 해줘.
-완료 기준: 빈 값·잘못된 값·제출 실패·성공 흐름을 실제 확인. 프런트엔드 검사를 서버 검증의 대체물로 취급하지 마.
+Tidy the form from first input to submission complete.
+1. Check required vs optional, labels, correct input types, and autocomplete.
+2. Do not rely on placeholders alone; put format hints and errors next to the field they belong to.
+3. Block duplicate submits while sending, and keep entered values after a failure where possible.
+4. Make error location and submit result discoverable by keyboard and screen reader.
+Done when: the empty, invalid, submit-failure, and success flows were actually exercised. Do not treat front-end checks as a substitute for server-side validation.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

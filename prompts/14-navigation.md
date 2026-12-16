@@ -1,26 +1,26 @@
-# 14. 내비게이션 개선
+# 14. Improve navigation
 
-분류: 화면 · 직접 작성한 재사용 프롬프트
+Group: Screens · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-대상: {{웹·앱 화면}}
-주요 목적지: {{경로 목록}}
-핵심 과업: {{과업}}
+Target: {{web or app screen}}
+Main destinations: {{list of routes}}
+Core task: {{task}}
 
-목적지를 예측할 수 있는 내비게이션으로 정리해줘.
-1. 현재 위치와 이동 가능한 영역을 명확히 해줘.
-2. 메뉴 이름은 사용자의 용어로 쓰고 같은 목적지의 표현을 통일해줘.
-3. 모바일 메뉴의 열기·닫기·포커스 복귀·Escape 처리를 확인해줘.
-4. 고정 헤더가 콘텐츠와 키보드 포커스를 가리지 않게 해줘.
-완료 기준: 직접 URL 진입·뒤로 가기·긴 메뉴명·키보드 탐색 확인. 기존 경로 체계는 유지해줘.
+Organize navigation so users can predict where each item leads.
+1. Make the current location and the places they can go clear.
+2. Name menu items in the users' vocabulary and use one wording per destination.
+3. Check the mobile menu's open, close, focus return, and Escape handling.
+4. Make sure a fixed header does not cover content or keyboard focus.
+Done when: direct URL entry, back navigation, long menu names, and keyboard navigation were checked. Keep the existing route structure.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

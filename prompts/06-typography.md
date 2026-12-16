@@ -1,26 +1,26 @@
-# 06. 타이포그래피 개선
+# 06. Improve typography
 
-분류: 기본 · 직접 작성한 재사용 프롬프트
+Group: Foundations · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-대상 화면: {{화면}}
-언어: {{한국어·영어·혼합}}
-브랜드 서체: {{있으면 입력}}
+Target screen: {{screen}}
+Language: {{Korean, English, or mixed}}
+Brand typeface: {{if any}}
 
-제목, 본문, 보조 정보, 버튼의 글자 위계를 정리해줘.
-1. 실제 콘텐츠로 크기·굵기·행간·문단 폭을 조정해줘. 한국어 줄바꿈과 긴 영문도 확인해줘.
-2. 폰트 변경이 필요하면 후보를 두 개 이내로 좁히고 지원 문자·라이선스 출처를 확인해줘.
-3. 필요한 굵기만 불러오고 대체 폰트와 로딩 실패 시 화면을 고려해줘.
-4. 버튼이나 입력칸 높이가 글자 때문에 깨지지 않는지 확인해줘.
-완료 기준: 모바일에서 제목·본문·보조 정보가 구별되고 텍스트 확대 시 내용이 잘리지 않음. 브랜드 서체 유지가 합리적이면 교체하지 마.
+Sort out the type hierarchy of headings, body, secondary text, and buttons.
+1. Adjust size, weight, line height, and measure using real content. Check line breaking in Korean and long English strings.
+2. If a font change is needed, narrow it to two candidates or fewer and verify character coverage and the license source.
+3. Load only the weights you need, and plan for a fallback font and for a failed font load.
+4. Check that button and input heights do not break because of the text.
+Done when: on mobile, heading, body, and secondary text are clearly distinct, and nothing is clipped at enlarged text sizes. If keeping the brand typeface is reasonable, do not replace it.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

@@ -1,25 +1,25 @@
-# 21. 접근성 확인과 수정
+# 21. Check and fix accessibility
 
-분류: 검수 · 직접 작성한 재사용 프롬프트
+Group: Review · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-대상: {{화면}}
-핵심 사용자 흐름: {{흐름}}
+Target: {{screen}}
+Key user flow: {{flow}}
 
-접근성 문제를 확인하고 이번 화면 범위에서 수정해줘.
-1. 의미에 맞는 요소, 제목 순서, label, 대체 텍스트를 확인해줘.
-2. 키보드만으로 흐름을 완료하고 포커스 표시·순서·모달 복귀를 확인해줘.
-3. 텍스트·컨트롤 대비, 색 외의 상태 단서, 확대·리플로·모션 감소를 확인해줘.
-4. 자동 검사와 수동 검사 결과를 따로 기록해줘. 기준 수치가 필요하면 현재 공식 WCAG 문서를 조회해줘.
-완료 기준: 재현 방법·수정·재확인 결과가 남아 있음. 자동 검사 통과만으로 전체 WCAG 준수를 선언하지 마.
+Find accessibility problems and fix them within the scope of this screen.
+1. Check semantic elements, heading order, labels, and alt text.
+2. Complete the flow with the keyboard only, and check focus visibility, order, and return after a modal.
+3. Check text and control contrast, state cues other than color, zoom and reflow, and reduced motion.
+4. Record automated and manual results separately. If you need threshold values, look up the current official WCAG documents.
+Done when: reproduction steps, fixes, and re-check results are on record. Do not declare full WCAG conformance from passing automated checks.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

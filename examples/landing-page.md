@@ -1,42 +1,42 @@
-# 가상 랜딩페이지에 적용하는 예시
+# Worked example on a fictional landing page
 
-아래는 사용법을 설명하는 가상 예시다. 실제 제품 성과나 사용자 실험 결과가 아니다.
+This is a fictional example that shows how to use the prompts. It is not a real product result or a user experiment.
 
-## 상황
+## Situation
 
-작은 예약 관리 서비스의 소개 화면. 목표는 데모 신청이며 실제 기능은 일정 조회와 예약 상태 관리다. 현재 화면은 같은 크기의 카드가 반복되고 제목과 본문이 비슷하며 데모 신청 버튼이 다른 링크와 같은 강도로 보인다.
+The intro screen of a small booking-management service. The goal is a demo request, and the real features are schedule lookup and booking status management. The current screen repeats same-sized cards, the headings and body text look alike, and the demo-request button has the same strength as the other links.
 
-## 브리프 입력
+## Brief input
 
 ```text
-서비스: 소규모 팀을 위한 예약 관리 서비스
-대상 사용자: 예약 일정을 함께 관리하는 운영 담당자
-대상 화면: 기존 프로젝트의 홈 화면
-가장 중요한 행동: 데모 신청 폼 열기
-유지할 것: 기존 폼 제출 API, 라우팅, 로고, 실제 기능 설명
-변경 범위: 첫 화면과 데모 CTA
-완료 기준: 모바일에서 설명과 CTA 구별, 실제 폼 열기, 기존 API 유지
+Service: booking management for small teams
+Target users: operations staff who manage booking schedules together
+Target screen: the home screen of the existing project
+Most important action: open the demo request form
+Keep: the existing form submission API, routing, logo, and real feature descriptions
+Scope: the first screen and the demo CTA
+Done when: on mobile the description and the CTA are distinct, the real form opens, and the existing API is untouched
 ```
 
-이 정보를 [01 브리프](../prompts/01-project-brief.md)와 [02 진단](../prompts/02-design-audit.md)의 입력에 사용한다. 예시만으로 저장소 경로나 API가 존재한다고 가정하지 않는다.
+Use this information as the input for the [01 brief](../prompts/01-project-brief.md) and the [02 audit](../prompts/02-design-audit.md). Do not assume that a repository path or API exists just because the example mentions one.
 
-## 참고 자료 선택
+## Choosing references
 
-CTA Gallery에서 폼으로 이어지는 사례를 고른다. 사례 링크와 캡처를 [03](../prompts/03-reference-analysis.md)에 넣고 제목·설명·버튼의 관계만 분석한다. 원본 제품의 브랜드와 후기를 복사하지 않는다.
+Pick an example from CTA Gallery that leads into a form. Put the example link and a capture into [03](../prompts/03-reference-analysis.md) and analyze only the relationship between heading, description, and button. Do not copy the original product's brand or testimonials.
 
-## 한 영역씩 적용
+## Apply one area at a time
 
-[06 타이포그래피](../prompts/06-typography.md)와 [07 여백](../prompts/07-spacing-layout.md)을 순서대로 실행한 뒤 [10 CTA](../prompts/10-cta.md)를 사용한다.
+Run [06 Typography](../prompts/06-typography.md) and [07 Spacing](../prompts/07-spacing-layout.md) in that order, then use [10 CTA](../prompts/10-cta.md).
 
-가상 문구 수정 예:
+Fictional copy edits:
 
-| 기존 문구 | 수정안 | 이유 |
+| Original copy | Revised | Why |
 | --- | --- | --- |
-| 업무의 미래를 혁신하세요 | 팀 예약 일정을 한곳에서 확인하세요 | 실제 기능을 구체적으로 설명 |
-| 시작하기 | 데모 신청하기 | 버튼 이후 행동과 일치 |
+| Revolutionize the future of work | See your team's bookings in one place | Describes the real feature concretely |
+| Get started | Request a demo | Matches what happens after the button |
 
-이 예시는 실제 기능이 해당 설명과 맞을 때만 적용한다. 응답 시간·무료 여부 등 제공되지 않은 조건을 추가하지 않는다.
+Apply this example only when the real feature matches the description. Do not add conditions that are not offered, such as response time or whether it is free.
 
-## 확인
+## Checking
 
-[23 검수](../prompts/23-before-after-review.md)와 [체크리스트](../guides/checklist.md)를 사용한다. 작은 화면, 긴 제목, 키보드 포커스, 폼 열기와 제출 실패를 확인한다. 실제 제출을 실행할 수 없다면 미확인으로 남긴다. 전환율은 측정 전까지 효과로 보고하지 않는다.
+Use the [23 review](../prompts/23-before-after-review.md) and the [checklist](../guides/checklist.md). Check small screens, long headings, keyboard focus, opening the form, and a failed submission. If you cannot run a real submission, leave it as unverified. Do not report conversion as an effect until it has been measured.

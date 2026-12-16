@@ -1,26 +1,26 @@
-# 10. CTA 문구와 배치 개선
+# 10. Improve CTA wording and placement
 
-분류: 화면 · 직접 작성한 재사용 프롬프트
+Group: Screens · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-대상 영역: {{영역}}
-버튼을 누르면 일어나는 일: {{실제 동작}}
-사용자가 망설일 이유: {{비용·가입·시간 등}}
+Target area: {{area}}
+What happens when the button is pressed: {{actual behavior}}
+Why a user might hesitate: {{cost, sign-up, time, etc.}}
 
-CTA를 실제 동작에 맞게 다듬어줘.
-1. 해당 의사결정 영역의 주 행동을 하나 정하고 보조 행동과 구분해줘.
-2. 버튼 문구를 구체적인 동사로 쓰고 필요한 조건을 가까이에 배치해줘.
-3. hover·focus·loading·disabled·실패 후 재시도를 확인해줘.
-4. 링크와 버튼은 동작 의미에 맞는 HTML 요소로 써줘.
-완료 기준: 버튼을 누르기 전 결과를 예상할 수 있고 키보드로 실행 가능. 시각 개선을 실제 전환율 상승으로 보고하지 마.
+Tune the CTA to match what it actually does.
+1. Pick one primary action for this decision area and distinguish it from secondary actions.
+2. Write the button label as a specific verb and place any needed conditions close by.
+3. Check hover, focus, loading, disabled, and retry after failure.
+4. Use the HTML element that fits the meaning: links for navigation, buttons for actions.
+Done when: a user can predict the outcome before pressing, and it works from the keyboard. Do not report a visual improvement as a conversion gain.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

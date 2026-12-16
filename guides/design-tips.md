@@ -1,64 +1,64 @@
-# 디자인 개선 팁
+# Design improvement tips
 
-아래 내용은 이 저장소의 실무 권장안이다. 서비스 업체의 효과 보장이나 전환율 실험 결과가 아니다.
+Everything below is practical advice from this repository. It is not a vendor's guarantee of results and not the outcome of a conversion experiment.
 
-## 정보 위계
+## Information hierarchy
 
-- 화면마다 사용자가 해야 할 과업을 먼저 정한다. 제목, 설명, 입력, 행동 버튼의 순서는 그 과업을 따른다.
-- 첫 화면에는 누구를 위한 제품인지, 무엇을 해결하는지, 다음에 무엇을 할 수 있는지가 보여야 한다.
-- 데이터 밀도가 높은 도구와 홍보용 랜딩페이지에 같은 여백·타이포 규칙을 그대로 적용하지 않는다.
-- 강조할 요소를 늘리기 전에 덜 중요한 요소의 시각적 강도를 줄인다.
+- Decide the task the user must complete on each screen first. The order of heading, description, input, and action button follows that task.
+- The first screen should show who the product is for, what it solves, and what they can do next.
+- Do not apply the same spacing and type rules unchanged to a data-dense tool and a promotional landing page.
+- Before adding more emphasis, reduce the visual strength of the less important elements.
 
-## 타이포그래피
+## Typography
 
-- 서체 교체 전에 크기·굵기·행간·줄 길이부터 확인한다. 같은 서체로도 위계가 달라진다.
-- 제목·본문·보조 정보의 역할을 나누고 예외 크기를 줄인다. 로고를 제외하면 서체 한두 계열부터 검토한다.
-- 한국어는 실제 제목과 본문으로 확인한다. 영문 샘플이 예쁘다는 이유로 한글 조합까지 좋다고 가정하지 않는다.
-- 폰트가 한글을 지원하지 않으면 폴백이 적용된다. 한글·영문·숫자를 함께 놓고 높이와 굵기를 비교한다.
-- 웹폰트 파일과 굵기를 줄이고 로딩 전후 줄바꿈을 확인한다. 무료 이용과 파일 재배포 조건은 별개로 확인한다.
+- Before swapping typefaces, check size, weight, line height, and line length. The same typeface can give a different hierarchy.
+- Give headings, body, and secondary text distinct roles, and reduce one-off sizes. Apart from the logo, start by considering one or two type families.
+- Check Korean with real headings and body text. Do not assume the Hangul pairing is good because an English sample looks nice.
+- If a font does not support Hangul, a fallback is used. Put Hangul, Latin, and numerals side by side and compare height and weight.
+- Reduce web font files and weights, and check line breaks before and after loading. Check separately whether free use and redistribution of the font files are allowed.
 
-## 여백과 레이아웃
+## Spacing and layout
 
-- 같은 그룹 안은 가깝게, 다른 그룹 사이는 더 벌린다. 간격은 내용의 관계를 보여준다.
-- 콘텐츠 최대 폭과 정렬축을 정한다. 화면이 넓어진다고 본문을 끝없이 늘리지 않는다.
-- 카드·테두리·그림자를 추가하기 전에 여백과 제목만으로 구분할 수 있는지 본다.
-- 고정 높이와 절대 위치는 긴 콘텐츠를 넣어 검증한다. 데모 문장 길이에만 맞추지 않는다.
-- 반복되는 간격은 토큰으로 묶되 작은 화면의 모든 수치를 일괄 축소하지 않는다.
+- Keep things inside a group close and put more space between groups. Spacing shows how content relates.
+- Set a maximum content width and an alignment axis. Do not stretch body text endlessly as the screen widens.
+- Before adding cards, borders, or shadows, see whether whitespace and headings alone can separate the content.
+- Verify fixed heights and absolute positioning with long content, not just the length of the demo sentences.
+- Group repeated spacing into tokens, but do not scale every value down uniformly for small screens.
 
-## 색과 표면
+## Color and surfaces
 
-- 색을 장식보다 역할로 관리한다. 강조, 오류, 성공, 선택 상태가 뒤섞이지 않게 한다.
-- 중요한 행동이 눈에 띄도록 주변의 경쟁하는 강조를 줄인다.
-- 그라데이션·유리 효과·그림자 자체가 나쁜 것은 아니다. 정보 구분이나 브랜드 목적이 있는지 확인한다.
-- disabled와 보조 텍스트가 지나치게 흐리면 읽기 어렵다. 실제 배경과 함께 대비를 측정한다.
+- Manage color by role, not decoration. Keep emphasis, error, success, and selected states from mixing.
+- Reduce competing emphasis around the important action so it stands out.
+- Gradients, glass effects, and shadows are not bad in themselves. Check whether they serve to separate information or a brand purpose.
+- Overly faint disabled and secondary text is hard to read. Measure contrast against the real background.
 
-## CTA·요금제·폼
+## CTA, pricing, and forms
 
-- 버튼 이름으로 다음 동작을 예상할 수 있게 한다. 모든 곳을 같은 '시작하기'로 통일하지 않는다.
-- 가격·가입 필요 여부·예상 단계처럼 판단에 필요한 사실은 버튼 가까이에 둔다.
-- 추천·인기·할인 표시는 실제 근거가 있을 때만 사용한다.
-- 입력칸에는 label을 붙이고 오류는 문제가 난 항목과 연결한다. 입력값을 유지하고 재시도를 제공한다.
-- 예쁜 CTA 사례는 가설의 출발점이다. 실제 전환 효과는 사건 정의와 분모를 정한 뒤 별도로 측정한다.
+- Let the button name predict the next action. Do not unify everything under the same "Get started".
+- Put the facts needed for a decision, such as price, whether sign-up is required, and the expected steps, close to the button.
+- Use "recommended", "popular", and discount labels only when there is real basis for them.
+- Give inputs labels and tie errors to the field that has the problem. Keep the entered values and offer a retry.
+- A good-looking CTA example is a starting hypothesis. Measure real conversion separately, after defining the event and the denominator.
 
-## 푸터
+## Footer
 
-- 실제 링크 목록을 먼저 만들고 사용자의 목적에 따라 그룹으로 묶는다.
-- 링크가 적은 서비스에 거대한 다단 푸터를 억지로 넣지 않는다.
-- 지원·약관·개인정보 등 필요한 정보를 찾기 쉽게 배치한다. 존재하지 않는 페이지는 생성된 링크로 채우지 않는다.
-- 큰 타이포와 모션은 페이지 전체 분위기와 정보량에 맞을 때 선택한다.
+- Make the list of real links first and group them by what users are trying to do.
+- Do not force a huge multi-column footer onto a service with few links.
+- Place support, terms, and privacy where they are easy to find. Do not pad with generated links to pages that do not exist.
+- Choose large type and motion only when they suit the mood and amount of information on the whole page.
 
-## 모션과 3D
+## Motion and 3D
 
-- 모션마다 무엇을 눌렀고 무엇이 바뀌었는지 설명할 수 있어야 한다.
-- 시작·변화·종료 상태를 먼저 정의한다. 타이밍은 참고값을 출발점으로 실제 기기에서 조정한다.
-- 단순 이동·투명도 변화는 transform·opacity를 우선 검토하되 실제 병목은 측정한다.
-- 연속 클릭, 동작 취소, 느린 기기, 모션 감소 설정에서도 기능이 유지돼야 한다.
-- 영상·3D 로딩이 실패해도 메시지와 CTA는 사용할 수 있게 한다. 콘텐츠 접근을 인트로 뒤에 가두지 않는다.
+- For each motion you should be able to say what was pressed and what changed.
+- Define the start, change, and end states first. Treat timing references as a starting point and tune on real devices.
+- Prefer transform and opacity for simple movement and fades, but measure the real bottleneck.
+- Function must survive repeated clicks, cancelled actions, slow devices, and reduced-motion settings.
+- If video or 3D fails to load, the message and the CTA should still work. Do not lock access to content behind an intro.
 
-## AI에 요청하는 방법
+## How to ask the AI
 
-- '고급스럽게' 뒤에 기준을 붙인다. 예: '제목 대비와 그룹 간 여백을 명확히 하고 본문 가독성을 유지해줘'.
-- 바꿀 영역, 유지할 기능, 실제 콘텐츠, 참고 자료를 함께 준다.
-- 전체를 한 번에 바꾸기보다 대표 화면 하나를 검수한 뒤 같은 규칙을 넓힌다.
-- 반복 수정할 때 바뀐 조건만 명시한다. 이전에 합의한 방향을 매번 새로 만들지 않는다.
-- '확인했다'는 보고에는 실행 환경과 검사 방법이 있어야 한다. 못 본 화면·못 돌린 검사는 미확인으로 남긴다.
+- Follow "make it premium" with criteria. For example: "Make the heading contrast and the spacing between groups clear while keeping body text readable."
+- Give the area to change, the features to keep, the real content, and the references together.
+- Rather than changing everything at once, review one representative screen and then extend the same rules.
+- When iterating, state only the conditions that changed. Do not re-derive a direction you already agreed on every time.
+- A report that something was "checked" should name the environment and the method. Leave screens you did not see and checks you did not run as unverified.

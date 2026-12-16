@@ -1,26 +1,26 @@
-# 03. 레퍼런스에서 쓸 원칙 추출
+# 03. Extract principles from a reference
 
-분류: 시작 · 직접 작성한 재사용 프롬프트
+Group: Start · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-참고 자료: {{URL과 첨부 화면}}
-현재 화면: {{화면}}
-가져오고 싶은 부분: {{타이포·구성·동작 등}}
+Reference: {{URLs and attached screens}}
+Current screen: {{screen}}
+What I want to borrow: {{typography, composition, motion, etc.}}
 
-참고 화면을 보고 내 화면에 적용할 디자인 원칙을 추출해줘.
-1. 제목과 본문 크기 대비, 콘텐츠 폭, 정렬축, 여백, 색의 역할을 설명해줘.
-2. 관찰값과 추정값을 구분해줘. 스크린샷만으로 정확한 CSS·동작을 단정하지 마.
-3. 유지할 기능과 콘텐츠를 기준으로 적용 / 수정해서 적용 / 제외를 구분해줘.
-4. 각 원칙을 현재 화면의 특정 영역과 연결해줘.
-완료 기준: 출처별로 적용할 원칙과 대상 영역이 연결된 표. 브랜드 자산·문구를 그대로 복제하지 말고, 구현은 다음 단계로 남겨줘.
+Look at the reference and extract design principles I can apply to my screen.
+1. Describe the title-to-body size contrast, content width, alignment axis, spacing, and the role of each color.
+2. Separate what you observed from what you inferred. Do not assert exact CSS or behavior from a screenshot alone.
+3. Based on the features and content I must keep, sort each principle into apply / adapt and apply / exclude.
+4. Tie each principle to a specific area of the current screen.
+Done when: a table, per source, linking each principle to the area it applies to. Do not copy brand assets or wording verbatim, and leave implementation for the next step.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

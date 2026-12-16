@@ -1,39 +1,39 @@
-# 프롬프트 목록
+# Prompt index
 
-모든 프롬프트는 이 저장소를 위해 직접 작성했다. 특정 서비스의 유료 프롬프트 원문이 아니다.
-입력값을 채운 뒤 한 번에 한 작업만 실행한다. 진단·분석 프롬프트는 코드 변경을 요청하지 않는다.
+Every prompt was written for this repository. None is the text of a paid prompt from any service.
+Fill in the placeholders and run one task at a time. Diagnosis and analysis prompts do not ask for code changes.
 
-| 번호 | 프롬프트 | 분류 |
+| No. | Prompt | Group |
 | --- | --- | --- |
-| 01 | [작업 브리프 만들기](01-project-brief.md) | 시작 |
-| 02 | [현재 화면 진단](02-design-audit.md) | 시작 |
-| 03 | [레퍼런스에서 쓸 원칙 추출](03-reference-analysis.md) | 시작 |
-| 04 | [시각 방향 두 가지 비교](04-visual-direction.md) | 시작 |
-| 05 | [디자인 토큰 정리](05-design-tokens.md) | 기본 |
-| 06 | [타이포그래피 개선](06-typography.md) | 기본 |
-| 07 | [여백과 정렬 개선](07-spacing-layout.md) | 기본 |
-| 08 | [색과 표면 정리](08-color-surface.md) | 기본 |
-| 09 | [첫 화면 메시지와 구성 개선](09-hero.md) | 화면 |
-| 10 | [CTA 문구와 배치 개선](10-cta.md) | 화면 |
-| 11 | [요금제 비교 영역 개선](11-pricing.md) | 화면 |
-| 12 | [폼과 가입 흐름 개선](12-forms.md) | 화면 |
-| 13 | [푸터 정보 구조 개선](13-footer.md) | 화면 |
-| 14 | [내비게이션 개선](14-navigation.md) | 화면 |
-| 15 | [모바일과 긴 콘텐츠 대응](15-responsive.md) | 구현 |
-| 16 | [로딩·빈 화면·오류·성공 상태](16-ui-states.md) | 구현 |
-| 17 | [화면 문구 정리](17-ux-copy.md) | 구현 |
-| 18 | [이미지와 아이콘 정리](18-imagery.md) | 구현 |
-| 19 | [작은 동작에 모션 추가](19-micro-interactions.md) | 모션 |
-| 20 | [스크롤·3D 연출 적용 판단](20-cinematic-motion.md) | 모션 |
-| 21 | [접근성 확인과 수정](21-accessibility.md) | 검수 |
-| 22 | [디자인 변경의 성능 영향 확인](22-performance.md) | 검수 |
-| 23 | [변경 전후 검수](23-before-after-review.md) | 검수 |
-| 24 | [마지막 마감](24-final-polish.md) | 검수 |
-| 25 | [MotionSites 디자인을 기존 코드에 적용](25-motionsites-workflow.md) | 도구 |
-| 26 | [MotionSites Studio에서 수정할 브리프](26-studio-customization.md) | 도구 |
-| 27 | [CTA Gallery 사례를 적용하기](27-cta-gallery-workflow.md) | 도구 |
-| 28 | [Fontshare 폰트 고르기와 적용](28-fontshare-workflow.md) | 도구 |
-| 29 | [Footer Design 사례를 적용하기](29-footer-gallery-workflow.md) | 도구 |
-| 30 | [60fps 동작을 분석하고 재현](30-60fps-workflow.md) | 도구 |
+| 01 | [Write a project brief](01-project-brief.md) | Start |
+| 02 | [Audit the current screen](02-design-audit.md) | Start |
+| 03 | [Extract principles from a reference](03-reference-analysis.md) | Start |
+| 04 | [Compare two visual directions](04-visual-direction.md) | Start |
+| 05 | [Consolidate design tokens](05-design-tokens.md) | Foundations |
+| 06 | [Improve typography](06-typography.md) | Foundations |
+| 07 | [Improve spacing and alignment](07-spacing-layout.md) | Foundations |
+| 08 | [Clean up color and surfaces](08-color-surface.md) | Foundations |
+| 09 | [Improve the hero message and layout](09-hero.md) | Screens |
+| 10 | [Improve CTA wording and placement](10-cta.md) | Screens |
+| 11 | [Improve the pricing comparison](11-pricing.md) | Screens |
+| 12 | [Improve forms and sign-up flow](12-forms.md) | Screens |
+| 13 | [Improve footer information architecture](13-footer.md) | Screens |
+| 14 | [Improve navigation](14-navigation.md) | Screens |
+| 15 | [Handle mobile and long content](15-responsive.md) | Implementation |
+| 16 | [Loading, empty, error, and success states](16-ui-states.md) | Implementation |
+| 17 | [Clean up UI copy](17-ux-copy.md) | Implementation |
+| 18 | [Clean up images and icons](18-imagery.md) | Implementation |
+| 19 | [Add small motion](19-micro-interactions.md) | Motion |
+| 20 | [Decide on scroll and 3D effects](20-cinematic-motion.md) | Motion |
+| 21 | [Check and fix accessibility](21-accessibility.md) | Review |
+| 22 | [Check the performance impact of design changes](22-performance.md) | Review |
+| 23 | [Review before and after](23-before-after-review.md) | Review |
+| 24 | [Final polish](24-final-polish.md) | Review |
+| 25 | [Apply a MotionSites design to existing code](25-motionsites-workflow.md) | Tools |
+| 26 | [Brief for editing in MotionSites Studio](26-studio-customization.md) | Tools |
+| 27 | [Apply a CTA Gallery example](27-cta-gallery-workflow.md) | Tools |
+| 28 | [Choose and apply a Fontshare font](28-fontshare-workflow.md) | Tools |
+| 29 | [Apply a Footer Design example](29-footer-gallery-workflow.md) | Tools |
+| 30 | [Analyze and reproduce a 60fps motion](30-60fps-workflow.md) | Tools |
 
-전체 흐름은 [작업 순서](../guides/workflow.md), 짧은 적용 예시는 [예시](../examples/landing-page.md)를 참고한다.
+For the overall flow see [Workflow](../guides/workflow.md); for a short worked example see [Example](../examples/landing-page.md).

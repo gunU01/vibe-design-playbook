@@ -1,7 +1,7 @@
-# 자료 출처와 이용 범위
+# Sources and terms of use
 
-이 저장소의 프롬프트와 가이드는 이번 정리를 위해 직접 작성했다. 서비스 설명은 `resources/sources.md`에 적은 공개 출처를 요약했다.
+The prompts and guides in this repository were written directly for this collection. Service descriptions summarize the public sources listed in `resources/sources.md`.
 
-각 서비스의 이름·브랜드·유료 프롬프트·소스 코드·스크린샷·영상·폰트 파일에 대한 권리는 해당 권리자에게 있다. 이 저장소는 그러한 원본 콘텐츠에 대한 사용·재배포 권한을 부여하지 않는다. 갤러리 열람이나 프롬프트 구매가 원본의 재배포를 허용하는지 별도로 확인한다.
+Rights to each service's name, brand, paid prompts, source code, screenshots, videos, and font files belong to their owners. This repository grants no right to use or redistribute that original content. Check separately whether browsing a gallery or buying a prompt allows redistribution of the original.
 
-이 저장소는 링크한 서비스의 공식 자료나 제휴 서비스가 아니다. 특정 디자인의 전환율·매출·생성 결과를 보장하지 않는다.
+This repository is not official material of the linked services and is not a partner service. It does not guarantee the conversion rate, revenue, or generated output of any particular design.

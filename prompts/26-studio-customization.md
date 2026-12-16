@@ -1,27 +1,27 @@
-# 26. MotionSites Studio에서 수정할 브리프
+# 26. Brief for editing in MotionSites Studio
 
-분류: 도구 · 직접 작성한 재사용 프롬프트
+Group: Tools · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-선택한 디자인: {{디자인}}
-브랜드: {{이름·색·서체}}
-실제 제품 정보와 자산: {{정보}}
-유지할 구성: {{구성}}
+Chosen design: {{design}}
+Brand: {{name, colors, typefaces}}
+Real product information and assets: {{information}}
+Layout to keep: {{layout}}
 
-이 디자인을 우리 제품에 맞게 수정해줘.
-1. 제목·설명·CTA를 제공한 실제 정보로 바꿔줘.
-2. 색과 서체는 브랜드 규칙에 맞추고 이미지의 역할과 크롭을 조정해줘.
-3. 없는 후기·회사 로고·숫자는 삭제하거나 실제 정보가 필요한 자리로 표시해줘.
-4. 모바일과 로딩·오류 상태를 확인하고 최종 코드에서 추가로 확인해야 할 항목을 알려줘.
-완료 기준: 데모 문구·가짜 링크가 남지 않고 출처가 확인된 자산만 사용. 호스팅이 끝났다고 보고하지 말고 코드 내보내기 후 별도로 검수할 수 있게 해줘.
+Edit this design to fit our product.
+1. Replace the headline, description, and CTA with the real information I provided.
+2. Match colors and typefaces to the brand rules, and adjust the role and crop of images.
+3. Delete testimonials, company logos, and numbers that do not exist, or mark the spots where real information is needed.
+4. Check mobile plus loading and error states, and list what still needs checking in the final code.
+Done when: no demo copy or fake links remain and only assets with a confirmed source are used. Do not report hosting as finished; make the result ready for a separate review after the code is exported.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

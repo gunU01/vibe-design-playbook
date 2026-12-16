@@ -1,182 +1,182 @@
 [
   {
     "id": "01",
-    "title": "작업 브리프 만들기",
-    "group": "시작",
+    "title": "Write a project brief",
+    "group": "Start",
     "path": "prompts/01-project-brief.md"
   },
   {
     "id": "02",
-    "title": "현재 화면 진단",
-    "group": "시작",
+    "title": "Audit the current screen",
+    "group": "Start",
     "path": "prompts/02-design-audit.md"
   },
   {
     "id": "03",
-    "title": "레퍼런스에서 쓸 원칙 추출",
-    "group": "시작",
+    "title": "Extract principles from a reference",
+    "group": "Start",
     "path": "prompts/03-reference-analysis.md"
   },
   {
     "id": "04",
-    "title": "시각 방향 두 가지 비교",
-    "group": "시작",
+    "title": "Compare two visual directions",
+    "group": "Start",
     "path": "prompts/04-visual-direction.md"
   },
   {
     "id": "05",
-    "title": "디자인 토큰 정리",
-    "group": "기본",
+    "title": "Consolidate design tokens",
+    "group": "Foundations",
     "path": "prompts/05-design-tokens.md"
   },
   {
     "id": "06",
-    "title": "타이포그래피 개선",
-    "group": "기본",
+    "title": "Improve typography",
+    "group": "Foundations",
     "path": "prompts/06-typography.md"
   },
   {
     "id": "07",
-    "title": "여백과 정렬 개선",
-    "group": "기본",
+    "title": "Improve spacing and alignment",
+    "group": "Foundations",
     "path": "prompts/07-spacing-layout.md"
   },
   {
     "id": "08",
-    "title": "색과 표면 정리",
-    "group": "기본",
+    "title": "Clean up color and surfaces",
+    "group": "Foundations",
     "path": "prompts/08-color-surface.md"
   },
   {
     "id": "09",
-    "title": "첫 화면 메시지와 구성 개선",
-    "group": "화면",
+    "title": "Improve the hero message and layout",
+    "group": "Screens",
     "path": "prompts/09-hero.md"
   },
   {
     "id": "10",
-    "title": "CTA 문구와 배치 개선",
-    "group": "화면",
+    "title": "Improve CTA wording and placement",
+    "group": "Screens",
     "path": "prompts/10-cta.md"
   },
   {
     "id": "11",
-    "title": "요금제 비교 영역 개선",
-    "group": "화면",
+    "title": "Improve the pricing comparison",
+    "group": "Screens",
     "path": "prompts/11-pricing.md"
   },
   {
     "id": "12",
-    "title": "폼과 가입 흐름 개선",
-    "group": "화면",
+    "title": "Improve forms and sign-up flow",
+    "group": "Screens",
     "path": "prompts/12-forms.md"
   },
   {
     "id": "13",
-    "title": "푸터 정보 구조 개선",
-    "group": "화면",
+    "title": "Improve footer information architecture",
+    "group": "Screens",
     "path": "prompts/13-footer.md"
   },
   {
     "id": "14",
-    "title": "내비게이션 개선",
-    "group": "화면",
+    "title": "Improve navigation",
+    "group": "Screens",
     "path": "prompts/14-navigation.md"
   },
   {
     "id": "15",
-    "title": "모바일과 긴 콘텐츠 대응",
-    "group": "구현",
+    "title": "Handle mobile and long content",
+    "group": "Implementation",
     "path": "prompts/15-responsive.md"
   },
   {
     "id": "16",
-    "title": "로딩·빈 화면·오류·성공 상태",
-    "group": "구현",
+    "title": "Loading, empty, error, and success states",
+    "group": "Implementation",
     "path": "prompts/16-ui-states.md"
   },
   {
     "id": "17",
-    "title": "화면 문구 정리",
-    "group": "구현",
+    "title": "Clean up UI copy",
+    "group": "Implementation",
     "path": "prompts/17-ux-copy.md"
   },
   {
     "id": "18",
-    "title": "이미지와 아이콘 정리",
-    "group": "구현",
+    "title": "Clean up images and icons",
+    "group": "Implementation",
     "path": "prompts/18-imagery.md"
   },
   {
     "id": "19",
-    "title": "작은 동작에 모션 추가",
-    "group": "모션",
+    "title": "Add small motion",
+    "group": "Motion",
     "path": "prompts/19-micro-interactions.md"
   },
   {
     "id": "20",
-    "title": "스크롤·3D 연출 적용 판단",
-    "group": "모션",
+    "title": "Decide on scroll and 3D effects",
+    "group": "Motion",
     "path": "prompts/20-cinematic-motion.md"
   },
   {
     "id": "21",
-    "title": "접근성 확인과 수정",
-    "group": "검수",
+    "title": "Check and fix accessibility",
+    "group": "Review",
     "path": "prompts/21-accessibility.md"
   },
   {
     "id": "22",
-    "title": "디자인 변경의 성능 영향 확인",
-    "group": "검수",
+    "title": "Check the performance impact of design changes",
+    "group": "Review",
     "path": "prompts/22-performance.md"
   },
   {
     "id": "23",
-    "title": "변경 전후 검수",
-    "group": "검수",
+    "title": "Review before and after",
+    "group": "Review",
     "path": "prompts/23-before-after-review.md"
   },
   {
     "id": "24",
-    "title": "마지막 마감",
-    "group": "검수",
+    "title": "Final polish",
+    "group": "Review",
     "path": "prompts/24-final-polish.md"
   },
   {
     "id": "25",
-    "title": "MotionSites 디자인을 기존 코드에 적용",
-    "group": "도구",
+    "title": "Apply a MotionSites design to existing code",
+    "group": "Tools",
     "path": "prompts/25-motionsites-workflow.md"
   },
   {
     "id": "26",
-    "title": "MotionSites Studio에서 수정할 브리프",
-    "group": "도구",
+    "title": "Brief for editing in MotionSites Studio",
+    "group": "Tools",
     "path": "prompts/26-studio-customization.md"
   },
   {
     "id": "27",
-    "title": "CTA Gallery 사례를 적용하기",
-    "group": "도구",
+    "title": "Apply a CTA Gallery example",
+    "group": "Tools",
     "path": "prompts/27-cta-gallery-workflow.md"
   },
   {
     "id": "28",
-    "title": "Fontshare 폰트 고르기와 적용",
-    "group": "도구",
+    "title": "Choose and apply a Fontshare font",
+    "group": "Tools",
     "path": "prompts/28-fontshare-workflow.md"
   },
   {
     "id": "29",
-    "title": "Footer Design 사례를 적용하기",
-    "group": "도구",
+    "title": "Apply a Footer Design example",
+    "group": "Tools",
     "path": "prompts/29-footer-gallery-workflow.md"
   },
   {
     "id": "30",
-    "title": "60fps 동작을 분석하고 재현",
-    "group": "도구",
+    "title": "Analyze and reproduce a 60fps motion",
+    "group": "Tools",
     "path": "prompts/30-60fps-workflow.md"
   }
 ]

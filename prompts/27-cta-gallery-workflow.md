@@ -1,26 +1,26 @@
-# 27. CTA Gallery 사례를 적용하기
+# 27. Apply a CTA Gallery example
 
-분류: 도구 · 직접 작성한 재사용 프롬프트
+Group: Tools · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-선택한 CTA 사례: {{사례 URL·스크린샷}}
-실제 동작: {{가입·구매·문의}}
-현재 영역: {{화면}}
+Chosen CTA example: {{example URL or screenshot}}
+Actual behavior: {{sign up, buy, contact}}
+Current area: {{screen}}
 
-사례의 메시지·버튼·보조 설명·시각 위계를 분석해 내 화면에 적용해줘.
-1. 선택한 사례가 내 행동 단계와 맞는지 먼저 판단해줘.
-2. 그대로 가져올 원칙과 제품에 맞게 바꿀 요소를 구분해줘.
-3. 실제 기능에 맞는 문구와 배치로 구현하고 모바일·키보드·처리 중 상태를 확인해줘.
-4. 전환율을 검증하려면 어떤 사건과 분모를 측정해야 하는지 제안해줘. 추적 도구 설치는 별도 요청 전까지 하지 마.
-완료 기준: 원본 브랜드를 복제하지 않고 버튼의 의미와 다음 단계가 분명함. 사례의 성과가 검증됐다고 단정하지 마.
+Analyze the example's message, button, supporting text, and visual hierarchy, then apply it to my screen.
+1. First judge whether the chosen example fits the stage of the user's journey that my screen serves.
+2. Separate the principles to take as is from the elements to change for my product.
+3. Implement with wording and placement that fit the real feature, and check mobile, keyboard, and in-progress states.
+4. Propose which event and denominator to measure to validate conversion. Do not install tracking until I ask separately.
+Done when: the button's meaning and next step are clear without copying the original brand. Do not assert that the example's results have been verified.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

@@ -1,37 +1,37 @@
-# 작업 순서
+# Workflow
 
-## 1. 비교 기준 남기기
+## 1. Capture a baseline
 
-현재 git 상태를 보고 사용자 변경을 보존한다. 대상 경로, 실제 콘텐츠, 데스크톱·모바일 뷰포트를 정해 변경 전 화면을 남긴다. 현재 기능과 깨지는 상태를 기록한다. 배포할 필요는 없다.
+Look at the current git state and preserve the user's changes. Fix the target route, the real content, and the desktop and mobile viewports, and capture the screen before you change anything. Record what works now and what is broken. You do not need to deploy anything.
 
-[브리프 양식](../examples/brief-template.md)에 대상 사용자와 가장 중요한 행동을 적는다. 목표가 문의라면 문의 버튼과 이후 흐름을 기준으로 판단한다. 모든 버튼을 같은 강도로 강조하지 않는다.
+In the [brief template](../examples/brief-template.md), write down the target users and the single most important action. If the goal is an inquiry, judge by the inquiry button and what happens after it. Do not give every button the same emphasis.
 
-## 2. 진단하고 참고 자료 고르기
+## 2. Diagnose and choose references
 
-[01](../prompts/01-project-brief.md) → [02](../prompts/02-design-audit.md) → [03](../prompts/03-reference-analysis.md) 순서로 사용한다. 실제 화면을 볼 수 없는 환경이면 스크린샷이나 관련 코드를 제공한다. URL을 전달했다는 사실만으로 AI가 화면을 봤다고 가정하지 않는다.
+Use [01](../prompts/01-project-brief.md) → [02](../prompts/02-design-audit.md) → [03](../prompts/03-reference-analysis.md) in that order. If the environment cannot show the real screen, supply a screenshot or the relevant code. Do not assume the AI saw the screen just because you passed a URL.
 
-전체 방향을 정할 기준 사례 하나와 부족한 부분을 보완할 사례 한두 개부터 시작한다. 사이트 이름만 전달하기보다 해당 사례 링크·캡처·적용할 부분을 지정한다. 모션은 정지 화면으로 타이밍을 판단할 수 없으므로 클립이나 스토리보드를 함께 준비한다.
+Start with one reference that sets the overall direction and one or two more that fill in what is missing. Rather than naming a site, point to the specific example link, capture, and the part to apply. Motion cannot be judged from a still image, so prepare a clip or a storyboard too.
 
-## 3. 대표 화면 하나 수정하기
+## 3. Fix one representative screen
 
-기존 토큰과 컴포넌트를 먼저 확인한다. 글자·여백·색을 정돈한 다음 첫 화면, CTA, 폼 등 중요한 영역을 고친다. 구조가 맞는지 확인한 뒤 반복 화면에 넓힌다. 같은 요청에 전면 개편과 기능 추가를 섞지 않는다.
+Check existing tokens and components first. Tidy type, spacing, and color, then fix the important areas such as the first screen, the CTA, and forms. Once the structure holds up, extend to the repeated screens. Do not mix a full redesign and new features into the same request.
 
-도구에 붙여넣을 때는 해당 Markdown의 코드 블록 전체를 사용한다. `{{입력값}}`은 실제 정보로 바꾼다. 공통 조건은 각 프롬프트 안에 있어 한 파일만 복사해도 적용된다. 전체 폴더를 한꺼번에 읽힐 필요는 없다.
+When pasting into a tool, use the whole code block of the Markdown file. Replace each `{{placeholder}}` with real information. The common rules are inside each prompt, so copying a single file is enough. You do not need to have the AI read the whole folder.
 
-## 4. 상태와 반응형 확인하기
+## 4. Check states and responsiveness
 
-정상 데이터 외에 로딩·빈 화면·오류·성공·긴 콘텐츠를 확인한다. 작은 화면과 텍스트 확대를 확인한다. 360·390·768·1440px은 출발점이며 모든 기기의 호환성을 보장하는 목록은 아니다.
+Besides normal data, check loading, empty, error, success, and long content. Check small screens and enlarged text. 360, 390, 768, and 1440px are starting points, not a list that guarantees compatibility with every device.
 
-## 5. 모션 추가하기
+## 5. Add motion
 
-정적 구성으로 전달되지 않는 상태 변화를 골라 [19](../prompts/19-micro-interactions.md)를 실행한다. 3D나 스크롤 연출은 [20](../prompts/20-cinematic-motion.md)으로 필요성을 먼저 검토한다. reduced motion과 자산 실패 상태를 함께 만든다.
+Pick the state changes that a static layout does not convey and run [19](../prompts/19-micro-interactions.md). For 3D or scroll effects, first review whether they are needed with [20](../prompts/20-cinematic-motion.md). Build reduced motion and the asset-failure state together with the effect.
 
-## 6. 완료 판단하기
+## 6. Decide whether you are done
 
-[23](../prompts/23-before-after-review.md)과 [체크리스트](checklist.md)를 사용한다. 같은 조건의 전후 화면, 실제 검사 결과, 남은 문제를 남긴다. 자동 검사만 통과했거나 AI가 코드를 읽었을 뿐이라면 시각 검수까지 끝났다고 하지 않는다.
+Use [23](../prompts/23-before-after-review.md) and the [checklist](checklist.md). Keep before/after screens under the same conditions, the real check results, and the remaining problems. If only automated checks passed, or the AI merely read the code, do not say visual review is complete.
 
-## MCP와 외부 서비스
+## MCP and external services
 
-MotionSites는 유료 디자인 접근을 위한 MCP를 안내한다. 60fps도 검색·모션 분석용 MCP를 제공하며 별도 유료 플랜을 안내한다. 상세 조건은 [사이트 비교](../resources/sites.md)를 본다.
+MotionSites offers an MCP for paid design access. 60fps also offers an MCP for search and motion analysis, with a separate paid plan. See the [site comparison](../resources/sites.md) for details.
 
-MCP 연결은 이 프롬프트 모음을 쓰는 필수 조건이 아니다. 설치·계정 연결은 사용 중인 도구의 공식 절차로 진행한다. 키와 토큰은 채팅이나 저장소에 적지 않는다. 사용자가 적법하게 확보한 자료를 직접 제공해도 작업할 수 있다.
+Connecting an MCP is not required to use this prompt collection. Set up installs and account connections through the official procedure of the tool you use. Do not write keys or tokens into chat or the repository. You can also work by directly supplying material you obtained legitimately.

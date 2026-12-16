@@ -1,26 +1,26 @@
-# 18. 이미지와 아이콘 정리
+# 18. Clean up images and icons
 
-분류: 구현 · 직접 작성한 재사용 프롬프트
+Group: Implementation · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-대상 화면: {{화면}}
-사용 가능한 자산: {{파일·출처}}
-이미지 목적: {{설명·증거·장식}}
+Target screen: {{screen}}
+Available assets: {{files and sources}}
+Purpose of the images: {{explain, prove, decorate}}
 
-이미지와 아이콘이 콘텐츠를 설명하도록 정리해줘.
-1. 의미 없는 장식보다 실제 제품·결과를 보여줄 수 있는지 검토해줘.
-2. 아이콘의 선 굵기·시각 크기·스타일을 맞추고 기존 라이브러리를 우선해줘.
-3. 이미지 비율·크롭·해상도·대체 텍스트·실패 시 상태를 정해줘.
-4. 접근 권한과 사용 조건이 확인된 자산만 포함해줘.
-완료 기준: 자산 출처와 용도가 기록되고, 크기 예약으로 로딩 중 배치가 크게 움직이지 않음. 외부 이미지를 허가 없이 재배포하지 마.
+Arrange images and icons so they explain the content.
+1. Check whether real product screens or results can replace meaningless decoration.
+2. Match icon stroke width, optical size, and style, and prefer the existing library.
+3. Decide image aspect ratio, crop, resolution, alt text, and the failure state.
+4. Include only assets whose access rights and terms of use are confirmed.
+Done when: asset sources and uses are recorded, and reserved sizes keep the layout from jumping while loading. Do not redistribute external images without permission.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

@@ -60,7 +60,7 @@ for item in catalog:
     body = path.read_text(encoding='utf-8')
     if not body.startswith(f'# {item["id"]}. {item["title"]}\n'):
         errors.append(f'Prompt title differs: {item["path"]}')
-    for required in ('{{', '완료 기준:', '공통 조건:', '```text'):
+    for required in ('{{', 'Done when:', 'Common rules:', '```text'):
         if required not in body:
             errors.append(f'Prompt missing {required}: {item["path"]}')
     if f']({path.name})' not in index:

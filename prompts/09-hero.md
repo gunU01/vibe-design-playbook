@@ -1,28 +1,28 @@
-# 09. 첫 화면 메시지와 구성 개선
+# 09. Improve the hero message and layout
 
-분류: 화면 · 직접 작성한 재사용 프롬프트
+Group: Screens · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-제품 설명: {{설명}}
-대상 사용자: {{대상}}
-핵심 행동: {{행동}}
-현재 첫 화면: {{화면}}
-확인된 증거 자료: {{실제 화면·고객 사례·없음}}
+Product description: {{description}}
+Target users: {{audience}}
+Key action: {{action}}
+Current hero: {{screen}}
+Evidence available: {{real screens, customer cases, or none}}
 
-첫 화면에서 누구를 위한 무엇인지 이해할 수 있게 고쳐줘.
-1. 제목, 한두 문장의 설명, 주 행동, 필요한 보조 행동의 순서로 구성해줘.
-2. 실제 제품 화면이나 작업 결과를 설명에 연결해줘.
-3. 버튼 주변에 다음 단계나 필요한 조건을 사실대로 적어줘.
-4. 모바일에서 메시지와 핵심 행동을 먼저 읽을 수 있게 해줘.
-완료 기준: 방문자가 제품 용도와 다음 행동을 설명할 수 있는 구성. 근거 없는 최고·유일·성과 수치나 가짜 후기는 넣지 마.
+Fix the first screen so a visitor can tell what this is and who it is for.
+1. Order it as headline, a sentence or two of explanation, the primary action, and any needed secondary action.
+2. Connect the explanation to a real product screen or real output.
+3. Near the button, state the next step or any required condition truthfully.
+4. On mobile, make sure the message and the key action can be read first.
+Done when: a visitor could explain what the product is for and what to do next. Do not add unsupported superlatives, "only", performance numbers, or fake testimonials.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

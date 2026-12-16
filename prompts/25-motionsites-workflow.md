@@ -1,26 +1,26 @@
-# 25. MotionSites 디자인을 기존 코드에 적용
+# 25. Apply a MotionSites design to existing code
 
-분류: 도구 · 직접 작성한 재사용 프롬프트
+Group: Tools · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-정당하게 이용 가능한 디자인·프롬프트·소스: {{직접 제공}}
-내 프로젝트: {{경로와 기술 스택}}
-가져올 범위: {{전체 시작점·특정 섹션}}
+Design, prompt, or source I am legitimately entitled to use: {{provided directly}}
+My project: {{path and tech stack}}
+Scope to bring in: {{whole starting point or a specific section}}
 
-첨부한 MotionSites 자료를 기존 프로젝트에 맞게 적용해줘.
-1. 자료가 실제로 제공됐는지 확인하고 접근할 수 없는 유료 내용을 추측하지 마.
-2. 사용할 구성·모션·자산과 기존 컴포넌트의 대응표를 만들어줘.
-3. 기존 라우팅·상태·폼을 보존하며 대표 화면 하나부터 구현해줘.
-4. 외부 영상·이미지·폰트의 사용 조건과 로딩 실패 대안을 확인해줘.
-완료 기준: 정적 모바일 대안, 핵심 행동, 관련 검사, 원래 코드와의 diff 확인. 받은 프롬프트나 유료 원본을 공개 문서에 재배포하지 마.
+Adapt the attached MotionSites material to my existing project.
+1. Confirm what was actually provided, and do not guess at paid content you cannot access.
+2. Build a mapping table between the layout, motion, and assets you will use and the existing components.
+3. Implement one representative screen first, preserving existing routing, state, and forms.
+4. Check the terms of use for any external video, images, and fonts, and plan for load failure.
+Done when: a static mobile alternative, the key action, the relevant checks, and a diff against the original code are confirmed. Do not republish the received prompt or the paid original in public documents.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

@@ -1,26 +1,26 @@
-# 13. 푸터 정보 구조 개선
+# 13. Improve footer information architecture
 
-분류: 화면 · 직접 작성한 재사용 프롬프트
+Group: Screens · Original reusable prompt
 
-`{{입력값}}`을 채우고 코드 블록 전체를 복사한다. 첨부나 접근 권한이 필요한 자료는 함께 제공한다.
+Fill in each `{{placeholder}}` and copy the whole code block. Attach any files or grant any access the prompt needs.
 
 ```text
-현재 푸터: {{화면}}
-실제 제공 링크: {{링크 목록}}
-사용자가 끝에서 찾을 정보: {{지원·약관·연락 등}}
+Current footer: {{screen}}
+Links that really exist: {{link list}}
+What users look for at the bottom: {{support, terms, contact, etc.}}
 
-푸터를 정보 탐색 목적에 맞게 재구성해줘.
-1. 링크를 사용자가 이해하는 범주로 묶고 중복·깨진 링크를 정리해줘.
-2. 브랜드 설명은 짧게, 지원·법적 정보는 찾기 쉽게 배치해줘.
-3. 콘텐츠 길이에 맞게 그리드를 잡고 모바일에서 읽기 순서를 유지해줘.
-4. 반복되는 대형 CTA가 필요한지 판단하고 실제 동작이 있을 때만 넣어줘.
-완료 기준: 모든 링크의 실제 목적지를 확인하고 키보드 탐색 가능. 없는 주소·SNS·법률 문서를 가짜 링크로 채우지 마.
+Rebuild the footer around how people look things up.
+1. Group links into categories users understand, and remove duplicates and broken links.
+2. Keep the brand blurb short and make support and legal information easy to find.
+3. Set the grid to fit the content length and keep the reading order on mobile.
+4. Decide whether a large repeated CTA is needed, and include one only if it does something real.
+Done when: the real destination of every link is verified and the footer is keyboard navigable. Do not fill gaps with fake URLs, social accounts, or legal pages that do not exist.
 
-공통 조건:
-- 기존 저장소 지침과 사용자의 변경 사항부터 확인하고, 요청한 화면·범위 안에서 작업한다.
-- 기존 기능·라우팅·데이터 흐름을 유지한다. 가능한 한 기존 컴포넌트와 의존성을 재사용한다.
-- 참고 URL을 읽거나 화면을 볼 수 없으면 그 한계를 밝힌다. 보지 않은 화면을 분석했다고 쓰지 않는다.
-- 고객사 로고, 후기, 사용자 수, 할인율, 전환율을 지어내지 않는다. 빠진 실제 정보는 표시한다.
-- 코드 변경 요청이면 아래의 완료 기준을 확인한다. 기획·진단 요청이면 구현하지 않고 분석 결과만 낸다.
-- 결과에는 바꾼 이유, 실제 실행한 검사, 남은 문제를 짧게 적는다. 배포·결제는 별도 요청이 있을 때만 한다.
+Common rules:
+- Read the repository's own instructions and any uncommitted user changes first, and stay inside the requested screen and scope.
+- Keep existing features, routing, and data flow. Reuse existing components and dependencies where you can.
+- If you cannot open a reference URL or see the screen, say so. Never claim to have analyzed something you did not see.
+- Do not invent client logos, testimonials, user counts, discounts, or conversion rates. Mark missing real information as missing.
+- For a code-change request, check the "Done when" line above. For a planning or diagnosis request, do not implement anything; report the analysis only.
+- In the result, briefly state why you changed things, which checks you actually ran, and what is still open. Deploy or take payment only when asked separately.
 ```

@@ -1,46 +1,46 @@
-# 완료 체크리스트
+# Completion checklist
 
-각 항목을 통과 / 미해결 / 미확인 / 해당 없음으로 기록한다. 해당 없음은 이유를 적는다. 이 목록은 전체 접근성 인증이나 성능 보증이 아니다.
+Record each item as pass / unresolved / unverified / not applicable. For "not applicable", give the reason. This list is not a full accessibility certification or a performance guarantee.
 
-## 범위와 기능
+## Scope and function
 
-- [ ] 사용자 변경을 보존하고 요청 밖 수정이 없는지 diff를 확인했다.
-- [ ] 기존 라우팅, 데이터, 폼 제출, 주요 동작을 확인했다.
-- [ ] 목표 행동이 분명하고 버튼 문구가 실제 동작과 맞는다.
-- [ ] 가짜 후기·고객사·숫자·링크·데모 문구가 남지 않았다.
+- [ ] I checked the diff to confirm user changes were preserved and nothing outside the request was edited.
+- [ ] I verified existing routing, data, form submission, and key behavior.
+- [ ] The target action is clear and the button wording matches what actually happens.
+- [ ] No fake testimonials, clients, numbers, links, or demo copy remain.
 
-## 시각과 콘텐츠
+## Visuals and content
 
-- [ ] 제목·본문·보조 정보의 위계가 보인다.
-- [ ] 같은 역할의 색·글자·여백·모서리가 일관된다.
-- [ ] 실제 한국어·영어·숫자와 긴 콘텐츠로 확인했다.
-- [ ] 이미지 크롭·깨진 이미지·대체 텍스트를 확인했다.
-- [ ] 사용한 외부 자산의 출처와 조건을 기록했다.
+- [ ] The hierarchy of headings, body, and secondary text is visible.
+- [ ] Color, type, spacing, and corner radii are consistent for the same role.
+- [ ] I tested with real Korean, English, numbers, and long content.
+- [ ] I checked image crops, broken images, and alt text.
+- [ ] I recorded the source and terms of every external asset I used.
 
-## 반응형과 상태
+## Responsive behavior and states
 
-- [ ] 작은 화면과 넓은 화면에서 겹침·잘림을 확인했다.
-- [ ] 텍스트 확대와 필요한 중간 너비를 확인했다.
-- [ ] 로딩·빈 화면·오류·성공·재시도를 확인했다.
-- [ ] 빠른 반복 조작과 뒤로 가기에서도 기능을 확인했다.
+- [ ] I checked for overlap and clipping on small and wide screens.
+- [ ] I checked enlarged text and any intermediate widths that matter.
+- [ ] I checked loading, empty, error, success, and retry.
+- [ ] I checked that things still work with rapid repeated actions and with back navigation.
 
-## 접근성과 모션
+## Accessibility and motion
 
-- [ ] 키보드만으로 핵심 흐름을 완료했다.
-- [ ] 포커스가 보이고 모달을 닫으면 적절한 위치로 돌아간다.
-- [ ] label·제목 순서·대체 텍스트·상태 안내를 확인했다.
-- [ ] 색 대비를 실제 조합으로 측정했고 색 외의 단서가 있다.
-- [ ] reduced motion과 연출 자산 실패 시에도 사용할 수 있다.
+- [ ] I completed the core flow with the keyboard alone.
+- [ ] Focus is visible, and closing a modal returns focus to a sensible place.
+- [ ] I checked labels, heading order, alt text, and status announcements.
+- [ ] I measured contrast on the actual color pairs, and there are cues other than color.
+- [ ] The page is usable with reduced motion and when motion assets fail.
 
-## 확인 기록
+## Verification record
 
-- [ ] 관련 빌드·lint·테스트를 실행하고 실제 결과를 남겼다.
-- [ ] 같은 콘텐츠·뷰포트의 전후 화면을 비교했다. 없으면 현재 상태 검사로 표시했다.
-- [ ] 성능을 주장할 때 측정 환경·전후 결과를 적었다.
-- [ ] 못 확인한 항목과 남은 문제를 별도로 적었다.
+- [ ] I ran the relevant build, lint, and tests and recorded the real results.
+- [ ] I compared before and after on the same content and viewport. If I had no "before", I labeled it a current-state check.
+- [ ] When claiming a performance result, I wrote down the environment and the before/after numbers.
+- [ ] I listed unchecked items and remaining problems separately.
 
-기록 양식:
+Record format:
 
-| 항목 | 판정 | 확인 방법·증거 | 남은 일 |
+| Item | Verdict | Method and evidence | What is left |
 | --- | --- | --- | --- |
-| 예: 모바일 폼 제출 | 미확인 | 테스트 API 접근 불가 | 연결 후 실제 제출 확인 |
+| Example: mobile form submit | Unverified | Test API not reachable | Submit for real once connected |
