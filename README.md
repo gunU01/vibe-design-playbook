@@ -38,6 +38,7 @@ If an existing screen feels off, check type, spacing, and information hierarchy 
 - [Workflow and tool usage](guides/workflow.md)
 - [Design improvement tips](guides/design-tips.md)
 - [Completion checklist](guides/checklist.md)
+- [Design patterns AI should avoid](guides/anti-patterns.md)
 - [Comparison of six reference sites](resources/sites.md)
 - [Open-source animation repositories for AI agents](resources/animation-repos.md)
 - [Sources, scope of verification, and how to update](resources/sources.md)

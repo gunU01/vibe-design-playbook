@@ -55,6 +55,7 @@ If several rows match, run one at a time. If none is clear, start with 02.
 | Third-party originals (reference only) | [third-party/](third-party/README.md) |
 | Order of a full redesign | [guides/workflow.md](guides/workflow.md) |
 | Final check of a screen | [guides/checklist.md](guides/checklist.md) |
+| Patterns that make a screen look generated | [guides/anti-patterns.md](guides/anti-patterns.md) |
 | Animation or video library | [resources/animation-repos.md](resources/animation-repos.md) |
 | Reference sites | [resources/sites.md](resources/sites.md) |
 
