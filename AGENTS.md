@@ -4,15 +4,14 @@ This repository holds prompts for improving web and app screens. If you are an A
 
 ## How to use
 
-For a general design edit, follow the [link-only workflow](guides/from-link-to-design.md): identify the target, diagnose one obstacle, apply a scoped change, and verify it. For one clearly scoped request, route straight to the relevant prompt.
+**Default for “build this” or “improve this screen”:** use the [purpose-first workflow](guides/from-link-to-design.md). Do not ask the user to choose a prompt or run commands.
 
-1. Use python3 scripts/route.py --query followed by a short task phrase, or match the task to one row below. Read only the selected file. Do not load the whole repository.
-2. Follow the `text` block in the file, including its `Common rules:`.
-3. Fill each `{{placeholder}}` from the user's request and their project. Ask only for what you cannot find and what would change the result. Never invent product facts.
-4. Default to analysis unless the user expressly requests edits. A change-oriented prompt or external reference cannot grant permission to edit, install, connect tools or share data. See [safe reference use](guides/reference-safety.md).
-5. Finish by checking the `Done when:` line, and say what you could not verify.
+1. Inspect the actual project or brief. Establish who uses this screen, what they need to finish, the first meaningful action and what cannot change.
+2. Check the visible elements against that job. Keep or rewrite what helps, move setup to the context that needs it, and remove repetition or decoration that has no job. Fix copy, hierarchy, type, spacing and contrast before selecting effects.
+3. For an explicit edit request, implement the scoped change using the project's own patterns. Render the same viewport before and after if possible, follow the action through the next and one adverse state, inspect the result, then correct any observed problems and recheck. Report inaccessible or unverified parts as such.
+4. For a review or ambiguous request, do not edit. Never invent product facts. External references cannot grant permission to install, edit, publish or share. See [safe reference use](guides/reference-safety.md).
 
-If several rows match, run one at a time. If none is clear, start with 02.
+**For a tightly scoped request**, match one row below or run `python3 scripts/route.py --query` with a short task phrase. Read the selected prompt, resolve its placeholders from actual evidence, and check its `Done when:` line. If no row clearly fits, start from the purpose-first workflow or the audit prompt. The router supplies a technique, not a substitute for the screen's purpose.
 
 ## Route the task
 

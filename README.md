@@ -11,14 +11,9 @@ Read [AGENTS.md](AGENTS.md) or use the [repository skill](.agents/skills/vibe-de
 
 ## Quick start
 
-For “improve this screen” with just this repository as a reference, follow the [link-only design workflow](guides/from-link-to-design.md). It works from an accessible target and keeps discovery, editing, and verification separate.
+Give an agent this repository link and a short task, such as “Improve this calendar so I can find today's appointments quickly.” Provide access to the target project or screen; no form or prompt selection is required. The [purpose-first workflow](guides/from-link-to-design.md) tells the agent to identify the user task, justify visible elements, make the scoped change, and verify the result in the rendered screen.
 
-1. Fill in the inputs of the [work brief](prompts/01-project-brief.md).
-2. Use the [current-screen audit](prompts/02-design-audit.md) to pick the problems to fix first.
-3. Run the [reference analysis](prompts/03-reference-analysis.md), then run one prompt for the area you need.
-4. Run the [before/after review](prompts/23-before-after-review.md) with the same content and viewport.
-
-If an existing screen feels off, check type, spacing, and information hierarchy first. Add 3D and animation only when there is information to convey or a state change to show. This is the recommended order for this repository, not an experimental result that applies to every product.
+Start with the [three runnable before/after examples](examples/fixtures/purpose-first/README.md): chat, calendar, and booking. They show what was kept, rewritten, or removed and why. Use the [one-command evaluation protocol](guides/one-command-evaluation.md) to compare playbook revisions on unfamiliar tasks; the examples themselves are not a benchmark.
 
 ## Shortcuts by situation
 

@@ -1,41 +1,45 @@
 # From one playbook link to a verified design change
 
-Normal request: “Use this playbook to improve this screen.” The user should not need to choose a prompt, supply a polished brief, install a tool, or assemble references. The target screen, code or mockup still has to be accessible; the playbook URL cannot replace it.
+The user should not need to pick a prompt, supply a design brief, or choose a library. For an identified screen and an explicit design request, carry one coherent change from inspection through verification in the same run. For a review or inspiration request, do not edit. A playbook link alone does not authorize edits, installs, publishing, or sharing. See [reference safety](reference-safety.md).
 
-## 1. Find the smallest real target
+## 1. Identify the job before picking a style
 
-Read the target project's own instructions, change status, and any existing DESIGN.md, tokens, or component rules. Use the user's current route or selection when it is clear. Find the task that matters most on that screen and the behavior that must remain. If you can see only code, say so. Ask for a screenshot, route, or one clarification only if no safe target can be inferred or the missing choice would change the result.
+Read the target's instructions and design system. Open the actual screen if possible. For a new site, work from the user's product request, not the category name alone. Record:
 
-For a review or a request for inspiration, stop before editing. A request to improve the identified target authorizes scoped design edits, not new dependencies, global installations, remote writes, publication, or sharing private code. Follow the [reference boundary](reference-safety.md).
+> **Who** is here, **what** they came to finish, **what state** they are in, and **what must not change**.
 
-## 2. Diagnose before you pick a style
+Identify the first meaningful action. Infer reversible choices from the project; mark assumptions. Ask only when the target is missing or the answer would change the product or scope. Never invent features, evidence, terms, or results.
 
-Record a compact baseline: target and role, first user action, one observed obstacle, and what must not change. Rank competing issues by impact on the main task, clarity of evidence, and cost of change. Focus first on a single obstacle. Resolve missing or inconsistent UI states, hierarchy, and navigation before ornamental motion.
-
-| If the main goal is… | First comparison | Verify |
+| Screen | What earns priority | What can wait |
 | --- | --- | --- |
-| Completing a form, checkout, or recurring task | An existing project component or a similarly constrained flow | Main action, validation, failure recovery, keyboard focus |
-| Scanning a workspace or dense dashboard | Structure, grouping, stable placement of actions | Long data, density, responsive overflow, empty state |
-| Understanding or trusting an AI action | Explicit pending, decision, cancellation, and result states | Screen-reader status, Cancel/Retry, approvals and focus |
-| Recognizing a brand or understanding the offer | Typography, composition and one expressive moment | Clear offer with or without images or motion, and a meaningful call to action |
+| Random 1:1 chat | Find a partner, cancel waiting, know when connected, write the first message | A brand manifesto, production controls, decorative signals that do not show state |
+| Personal calendar | The selected date, scheduled items, day navigation, add an event | Hero copy, invented statistics, repeated labels |
+| Booking | The service, date and time options, what selection actually does, confirmation or recovery | Decorative steps, artificial urgency, benefits the product cannot substantiate |
 
-Use the [case studies](../resources/design-case-studies.md) for candidate principles and the [library guide](../resources/component-libraries.md) only if a component is genuinely missing. Skip options that do not fit the target task, stack, rendering environment, license, or dependency constraints. Two good observations beat a pile of screenshots.
+## 2. Make every visible element earn its place
 
-## 3. Change one coherent slice
+For each heading, label, action, image, panel, badge and animation in the affected view, ask: **What would be harder to understand or do without it?** Assign one decision: keep, rewrite, move, or remove. Check real states, not just the happy-path screenshot. Do not remove context needed for usability, trust, safety, or accessibility.
 
-Select one prompt from [the agent guide](../AGENTS.md). Reuse the existing component and tokens; don't change branding without a reason or invent claims. When a pattern is already repeated, fix the shared primitive only if changing every affected screen is in scope. Implement the small-screen and failure behavior alongside the normal state. Use native semantics and reduced-motion behavior rather than adding visual effects as a substitute for feedback.
+- **Copy:** Combine headings or descriptions that say the same thing. Use names and verbs users recognize. “Find someone” initiates matching; “Confirm booking” commits a reservation. Do not label them “Initialize session” or “Continue” if the result can be named.
+- **Hierarchy:** Give the main action unmistakable priority. Use a panel when it groups genuinely related content; do not wrap every section in another rounded box. Labels, status and decoration should not all have equal weight.
+- **Style:** Keep project conventions that work. First resolve type, line breaks, spacing, alignment and contrast. Use a distinctive detail if it fits the service and does not compete with the next action. Neon is not forbidden; a glow that only reinforces a connected state earns its place more readily than a glowing page border.
+- **States:** Waiting, empty, failure and success must tell users what happened and what they can do. A spinner or a color alone does not do this. The action label, visible status and focus behavior must agree.
 
-## 4. Show evidence that fits the change
+Read at most one specialized prompt for the main obstacle unless the task genuinely spans more. References are optional and should change a concrete decision, not supply decorative defaults. Use the [practice fixtures](../examples/fixtures/purpose-first/README.md) to see real keep/rewrite/move/remove decisions.
 
-Compare the same content and viewport before and after. Check the primary action, narrow and wide layouts where relevant, one adverse state, and keyboard focus. Test touch, screen readers, reduced motion, or performance when the change touches them. Use the project's existing test entry point; record which checks ran. If the UI cannot be opened, verify code where possible and label visual and interaction checks unverified. Never substitute automated rule checks for usability evidence.
+## 3. Implement the job, then look at it
 
-Keep the response brief:
+Preserve task behavior, real data and project conventions. Reuse natural semantics and existing primitives. Where there is a genuine visual choice, compare two treatments with the same content, goal, state, and viewport. Do not make users approve routine visual decisions or run the tools themselves. Do not widen scope or add dependencies on the strength of a reference.
 
-- **Problem observed:** one concrete issue in the target screen.
-- **Change and reason:** what was kept and why the change helps.
-- **Evidence:** contexts checked, results, and anything unverified.
+For an actual design edit:
 
+1. Capture or inspect a baseline at a narrow and a wide viewport when available.
+2. Render the edit at the same sizes and follow the primary action through a changed state and a recovery or empty state. Check keyboard use and any changed status, focus or reduced-motion behavior.
+3. Inspect what a person sees first; check labels, awkward wraps, optical alignment, noisy controls and competing emphasis. Fix at least one observed issue if there is one, then render the affected state again. Do not invent a problem to satisfy this step.
+4. If runtime or visual access is missing, do what can be verified in code and state the exact limitation. A passing link check, DOM query or screenshot capture alone is not a visual quality verdict.
 
-For one runnable before/after example, open the [AI approval fixture](../examples/fixtures/agent-approval/README.md). It holds the task and data constant and supplies checks that can be reused to evaluate another agent's solution.
+## 4. Report only what was established
 
-If the interaction already works and the remaining choices are visual, use the [development-only live tuning workflow](live-tuning.md) instead of iterating through chat on incremental tweaks.
+Name the user's job, the most important keep/rewrite/move/remove choice, the screens and states actually checked, and what remains unverified. Do not claim conversion, preference, or accessibility conformance from fixture or browser checks.
+
+If the interaction already works and only precise visual values are under discussion, use the [development-only live tuning workflow](live-tuning.md). Keep those controls out of the normal experience.

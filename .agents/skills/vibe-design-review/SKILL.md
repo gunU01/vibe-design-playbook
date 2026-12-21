@@ -5,7 +5,7 @@ description: Route natural-language web and app design requests to one Vibe Desi
 
 # Vibe design review
 
-For a broad request such as “improve this screen,” begin with the [link-only workflow](../../../guides/from-link-to-design.md). Inspect the target before selecting references or a prompt. Read case studies only when a concrete design decision needs evidence.
+For a broad request such as “improve this screen,” follow the [purpose-first workflow](../../../guides/from-link-to-design.md) end to end. Identify the user job, remove or rewrite elements that do not serve it, and for an explicit edit request render, inspect, correct and recheck what you change. Read the steps below for a tightly scoped request that needs a specialized prompt.
 
 1. Run the local router for the user, not as a command they must type. For example, python3 scripts/route.py --query '모바일 키보드 접근성 점검'. It emits one prompt path and inputs. When a user expressly requests code changes, pass --mode change; unclear intent and read-only reviews stay analyze.
 2. Open that one prompt and read the input screen or affected code. Read an example only if it helps. Resolve placeholders from actual evidence; do not invent. If the router falls back to 02 on a tie, use the audit to scope the work rather than editing both areas.
