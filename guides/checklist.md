@@ -31,6 +31,7 @@ Record each item as pass / unresolved / unverified / not applicable. For "not ap
 - [ ] I checked labels, heading order, alt text, and status announcements.
 - [ ] I measured contrast on the actual color pairs, and there are cues other than color.
 - [ ] The page is usable with reduced motion and when motion assets fail.
+- [ ] For AI or streaming UI, I checked meaningful status announcements, Cancel/Retry, and focus during updates with a screen reader or marked them unverified. See [WCAG 2.2](https://www.w3.org/TR/WCAG22/).
 
 ## Verification record
 

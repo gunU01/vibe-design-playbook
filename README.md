@@ -7,7 +7,7 @@ This repository is not a dump of paid prompts from MotionSites or any other serv
 
 ## For AI agents
 
-Point your agent at [AGENTS.md](AGENTS.md). It routes each task to a single prompt file. [prompts/catalog.json](prompts/catalog.json) lists every prompt with its mode and inputs.
+Read [AGENTS.md](AGENTS.md) or use the [repository skill](.agents/skills/vibe-design-review/SKILL.md). The offline [router](scripts/route.py) picks one prompt from [the catalog](prompts/catalog.json) and defaults to analysis. [llms.txt](llms.txt) is the short discovery index.
 
 ## Quick start
 
@@ -36,6 +36,8 @@ If an existing screen feels off, check type, spacing, and information hierarchy 
 - [Example code for every prompt](examples/code/README.md)
 - [Openly licensed third-party prompt originals](third-party/README.md)
 - [Workflow and tool usage](guides/workflow.md)
+- [Safe use of external references](guides/reference-safety.md)
+- [Repository review and priorities](guides/repository-review.md)
 - [Design improvement tips](guides/design-tips.md)
 - [Completion checklist](guides/checklist.md)
 - [Design patterns AI should avoid](guides/anti-patterns.md)
