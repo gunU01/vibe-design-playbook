@@ -34,3 +34,6 @@ Keep the response brief:
 - **Problem observed:** one concrete issue in the target screen.
 - **Change and reason:** what was kept and why the change helps.
 - **Evidence:** contexts checked, results, and anything unverified.
+
+
+For one runnable before/after example, open the [AI approval fixture](../examples/fixtures/agent-approval/README.md). It holds the task and data constant and supplies checks that can be reused to evaluate another agent's solution.

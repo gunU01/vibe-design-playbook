@@ -48,6 +48,7 @@ If an existing screen feels off, check type, spacing, and information hierarchy 
 - [Nine UI component and motion libraries](resources/component-libraries.md)
 - [Open-source animation repositories for AI agents](resources/animation-repos.md)
 - [Sources, scope of verification, and how to update](resources/sources.md)
+- [Runnable AI approval before/after](examples/fixtures/agent-approval/README.md)
 - [Landing page example](examples/landing-page.md)
 - [Work brief template](examples/brief-template.md)
 

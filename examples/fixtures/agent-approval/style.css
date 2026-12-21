@@ -1,0 +1,31 @@
+:root{color-scheme:light dark;--canvas:#fffdf8;--ink:#24221f;--sub:#51504b;--line:#76746d;--surface:#f6f2e8;--button:#293a30;--button-text:#fffdf8;--focus:#004f93}
+@media(prefers-color-scheme:dark){:root{--canvas:#201e19;--ink:#fffdf8;--sub:#d1cec2;--line:#a09e96;--surface:#2d2a24;--button:#c6e0ce;--button-text:#222921;--focus:#9ad0ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+main{max-inline-size:46rem;margin:auto;padding:1.2rem clamp(.85rem,4vw,2rem) 2rem}
+nav,.actions,.record-head{display:flex;align-items:center;flex-wrap:wrap;gap:.65rem 1rem}
+nav{gap:1rem;margin-bottom:1.4rem}
+a{color:var(--ink);text-underline-offset:.19em}
+[aria-current=page]{font-weight:700}
+header{margin-bottom:1.1rem}
+.eyebrow,dt,.simulation{color:var(--sub);font-size:.9rem}
+h1,h2,p{margin:0 0 .55rem}
+h1{font-size:clamp(1.6rem,6vw,2.3rem);line-height:1.1;overflow-wrap:anywhere}
+h2{font-size:1.15rem;line-height:1.2;overflow-wrap:anywhere}
+article,dialog{border:1px solid var(--line);background:var(--surface);padding:clamp(.8rem,4vw,1.35rem);border-radius:.7rem;color:var(--ink)}
+.record-head{justify-content:space-between}
+.record-head h2{margin:0}
+#badge{font-size:.8rem;border:1px solid var(--line);border-radius:1rem;padding:.13rem .6rem}
+dl{display:grid;gap:.6rem;margin:1rem 0}
+dl>div{display:grid;grid-template-columns:minmax(5.65rem,auto) minmax(0,1fr);gap:.55rem}
+dd{margin:0;overflow-wrap:anywhere}
+button{border:1px solid transparent;border-radius:.4rem;background:var(--button);color:var(--button-text);font:inherit;font-weight:650;padding:.48rem .8rem;min-block-size:44px;cursor:pointer;text-align:left}
+button.quiet{color:var(--ink);background:transparent;border-color:var(--line)}
+button:disabled,button[aria-disabled=true]{opacity:.65;cursor:default}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+#state{margin:.65rem 0 0;min-block-size:1.55em}
+.simulation{margin-top:1rem}
+dialog{width:min(25rem,calc(100% - 1.5rem));max-block-size:calc(100% - 1.5rem)}
+dialog::backdrop{background:rgb(0 0 0/.46)}
+dialog .actions{margin-top:1rem}
+[hidden]{display:none!important}

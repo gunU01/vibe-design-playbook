@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Review a release note · playbook example</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="fixture.js" defer></script>
+</head>
+<body>
+  <main id="app">
+    <nav aria-label="Examples">
+      <a href="?variant=before" id="before-link">Before</a>
+      <a href="?variant=after" id="after-link">After</a>
+    </nav>
+    <header>
+      <p class="eyebrow">Agent workspace / Release notes</p>
+      <h1>Review a release note</h1>
+      <p>Every action is simulated on this page. Nothing is sent or published.</p>
+    </header>
+    <article aria-labelledby="record-title">
+      <div class="record-head">
+        <h2 id="record-title">Calendar improvements</h2>
+        <span id="badge">Draft</span>
+      </div>
+      <dl>
+        <div><dt>Action</dt><dd>Publish release note</dd></div>
+        <div><dt>Destination</dt><dd>Demo workspace / Release notes</dd></div>
+        <div><dt>Visibility</dt><dd>Workspace members</dd></div>
+      </dl>
+      <p>Calendar events now show the date and time before the event title.</p>
+      <div class="actions">
+        <button id="primary" type="button">Review and publish</button>
+        <button id="stop" type="button" class="quiet" hidden>Cancel publish</button>
+      </div>
+      <p id="state">Ready to review.</p>
+    </article>
+    <aside class="simulation">
+      <label><input id="fail-next" type="checkbox"> Fail the next simulated publish</label>
+    </aside>
+  </main>
+
+  <dialog id="approval" aria-labelledby="approval-title" aria-describedby="approval-summary">
+    <h2 id="approval-title">Publish release note?</h2>
+    <p id="approval-summary">“Calendar improvements” will be visible to members of the Demo workspace in Release notes.</p>
+    <div class="actions">
+      <button id="dismiss" class="quiet" type="button">Cancel</button>
+      <button id="confirm" type="button">Publish demo note</button>
+    </div>
+  </dialog>
+</body>
+</html>
