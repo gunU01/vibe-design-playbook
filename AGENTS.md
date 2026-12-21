@@ -51,6 +51,8 @@ This repository holds prompts for improving web and app screens. If you are an A
 
 ## Other material
 
+For a user-supplied social post or article, use [source intake](guides/source-intake.md) before interpreting or integrating it. Separate original wording, attachments, linked evidence and recommendations.
+
 | Need | File |
 | --- | --- |
 | Example code for a prompt | [examples/code/](examples/code/README.md), same file name as the prompt |

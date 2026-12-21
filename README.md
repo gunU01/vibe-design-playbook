@@ -34,6 +34,7 @@ Start with the [three runnable before/after examples](examples/fixtures/purpose-
 - [Openly licensed third-party prompt originals](third-party/README.md)
 - [Workflow and tool usage](guides/workflow.md)
 - [Safe use of external references](guides/reference-safety.md)
+- [Read and verify a linked source before summarizing it](guides/source-intake.md)
 - [Repository review and priorities](guides/repository-review.md)
 - [Design improvement tips](guides/design-tips.md)
 - [Completion checklist](guides/checklist.md)

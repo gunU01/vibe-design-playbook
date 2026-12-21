@@ -12,6 +12,8 @@
 
 - [Purpose-first comparisons](https://github.com/gunU01/vibe-design-playbook/blob/main/examples/fixtures/purpose-first/README.md): three runnable before/after flows with reasons for keeping or removing elements.
 
+- [Source intake](https://github.com/gunU01/vibe-design-playbook/blob/main/guides/source-intake.md): read original content, label coverage, and verify linked evidence independently.
+
 ## Optional
 
 - [Component library comparison](https://github.com/gunU01/vibe-design-playbook/blob/main/resources/component-libraries.md): selection by use case, stack, and license.

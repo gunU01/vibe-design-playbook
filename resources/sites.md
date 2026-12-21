@@ -13,6 +13,10 @@ Checked on 2026-12-15, against public pages. I did not test real paid generation
 | [MotionSites Studio](https://studio.motionsites.ai/) | AI design editing and code export | Adapting a chosen design to your brand | [26](../prompts/26-studio-customization.md) |
 | [60fps](https://60fps.design/) | Real-app interaction examples | Analyzing state transitions and motion | [30](../prompts/30-60fps-workflow.md) |
 
+## Reading social reference lists
+
+See the [verified Max/Muse resource map](max-muse-reference-map.md) for seven references organized by design task, and [source intake](../guides/source-intake.md) for how the original was recovered and checked.
+
 ## MotionSites
 
 The official page describes a flow of choosing a design, copying its prompt, and editing it in an AI tool. Besides whole websites it also covers sections, backgrounds, and app interfaces. The [MCP guide](https://motionsites.ai/mcp) says it supports connecting tools such as Claude Code and Codex.
