@@ -38,6 +38,8 @@ For an actual design edit:
 3. Inspect what a person sees first; check labels, awkward wraps, optical alignment, noisy controls and competing emphasis. Fix at least one observed issue if there is one, then render the affected state again. Do not invent a problem to satisfy this step.
 4. If runtime or visual access is missing, do what can be verified in code and state the exact limitation. A passing link check, DOM query or screenshot capture alone is not a visual quality verdict.
 
+Use the target project’s existing checks. For changes to this playbook, run the [shared repository check](verification.md).
+
 ## 4. Report only what was established
 
 Name the user's job, the most important keep/rewrite/move/remove choice, the screens and states actually checked, and what remains unverified. Do not claim conversion, preference, or accessibility conformance from fixture or browser checks.

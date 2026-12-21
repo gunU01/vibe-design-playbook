@@ -69,16 +69,9 @@ The six-site guide was checked on **2026-12-15** and the component-library guide
 
 The prompts do not assume a tech stack. Screen inspection, browser, MCP, and video analysis features depend on the AI environment you run them in. When a tool is missing, leave what you could not check marked as unverified.
 
-## Local documentation check
+## Verify changes
 
-Uses only the Python 3 standard library.
-
-```sh
-python3 scripts/check_docs.py
-python3 scripts/test_route.py
-```
-
-It checks relative links and anchors in the documents, balanced code fences, and that the prompt catalog matches the files. It does not check whether external links are currently reachable, and it does not judge the quality of any generated UI.
+Run `sh scripts/check.sh` with Python 3.9+ and Node.js 20+; GitHub Actions runs the same offline check. On macOS, add `--webkit` to exercise the actual browser fixtures. See [verification](guides/verification.md) for what each check establishes. A green check does not replace visual review.
 
 ## Contributing
 

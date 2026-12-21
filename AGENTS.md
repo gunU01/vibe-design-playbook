@@ -68,5 +68,5 @@ For a user-supplied social post or article, use [source intake](guides/source-in
 ## Editing this repository
 
 - A new or renamed prompt needs updates to the file, its example in `examples/code/`, [prompts/catalog.json](prompts/catalog.json), [prompts/README.md](prompts/README.md), and the routing table above.
-- Run `python3 scripts/check_docs.py` before committing.
+- Run `sh scripts/check.sh` before committing. For fixture UI changes, also use `sh scripts/check.sh --webkit` on macOS and visually review the affected states. See [verification](guides/verification.md).
 - Do not commit paid originals, clips, screenshots, or font files without confirmed terms of use.

@@ -1,0 +1,23 @@
+# One task, one finish line
+
+Adapted from Lydia Hallie's [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/#give-claude-a-bigger-task). The transferable part is to give an agent a complete outcome and an independent way to check it. More latitude inside the task is not permission to publish, install integrations, change runtime settings, or relax checks.
+
+## A task worth handing over
+
+For example: “Make the selected day and its appointments unmistakable on the calendar. Keep the date controls, event data, and existing keyboard behavior. Finish by checking the empty day and adding an event at a narrow and a wide viewport.” This gives the agent room to inspect, edit, test and correct a real screen without asking permission for each visual adjustment. It does not grant permission to edit unrelated routes or sync real calendars.
+
+1. Establish what must work before editing. If a check already fails, report the baseline result separately.
+2. Use the same local command and CI run for mechanically checkable failures. Do not skip, weaken, or rewrite a failing check to declare a feature complete. If a check itself is wrong, explain the evidence and handle the change explicitly.
+3. Render and exercise the user path for visual changes. Compare the same content and viewport. If the environment cannot run a browser, report the missing evidence rather than treating a passing offline check as a visual pass.
+4. Finish with what changed, what passed, and what could not be checked. Deployment, protected branch settings, and installation of runtime hooks are separate operations.
+
+## Checks in this repository
+
+| Check | What it proves | What it does not prove |
+| --- | --- | --- |
+| `sh scripts/check.sh` | Local links and catalog; routing; offline X embed parsing; tuning state and demo script syntax | Live link availability, visual quality, or real third-party integration |
+| `sh scripts/check.sh --webkit` | Also exercises approval and purpose-first flows in isolated macOS WebKit | Human preference, full browser coverage, or assistive-technology conformance |
+| [Pull-request and main workflow](../.github/workflows/check.yml) | Executes the same portable check in GitHub Actions without an application secret | Whether branch protection is configured to require the check |
+| [One-command evaluation](one-command-evaluation.md) | A method to compare revisions against unseen tasks with reviewers | A result until that evaluation has actually been run |
+
+No global hooks, Claude permission mode, or cloud settings are installed by this playbook. For a host that already supports trusted hooks, a maintainer can point a hook at the shared command after reviewing its environment and failure policy. For a larger change requiring independent review, share only the necessary diff and ask for reproducible findings; avoid repeated cosmetic review loops.

@@ -14,6 +14,8 @@
 
 - [Source intake](https://github.com/gunU01/vibe-design-playbook/blob/main/guides/source-intake.md): read original content, label coverage, and verify linked evidence independently.
 
+- [Verification](https://github.com/gunU01/vibe-design-playbook/blob/main/guides/verification.md): give the agent one outcome and reuse the same offline checks locally and in CI.
+
 ## Optional
 
 - [Component library comparison](https://github.com/gunU01/vibe-design-playbook/blob/main/resources/component-libraries.md): selection by use case, stack, and license.
