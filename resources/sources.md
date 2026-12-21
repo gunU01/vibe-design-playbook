@@ -35,3 +35,7 @@ Service features and prices are point-in-time information based on the sources a
 ## How to update
 
 Check the official pricing and terms again before purchasing or connecting. When you change a service description, record the check date, the pages you actually read, and what changed. If you could not read a source, keep the earlier confirmed content distinct from the current unverified state. Do not settle terms of use from a shortened link or a third-party write-up alone.
+
+## December 21 component-library research
+
+See the [nine-library guide](component-libraries.md) for post attribution, individual official docs, source licenses and scope limits. Confirm the license for the exact item before treating a public demo as reusable code.

@@ -1,7 +1,7 @@
 # Vibe Design Playbook
 
 Prompts and working guides for polishing web and app screens that were built with AI.
-It collects **30 original prompts** you can paste into Claude Code or Codex, example code for each, design improvement tips, a review checklist, and notes on how to use six reference sites.
+It collects **30 original prompts** you can paste into Claude Code or Codex, example code for each, design improvement tips, a review checklist, notes on six reference sites, and a comparison of nine UI component and motion libraries.
 
 This repository is not a dump of paid prompts from MotionSites or any other service. It summarizes publicly available service descriptions with sources, and the prompts were written separately for real design edits. It is not affiliated with any of the services it mentions.
 
@@ -40,6 +40,7 @@ If an existing screen feels off, check type, spacing, and information hierarchy 
 - [Completion checklist](guides/checklist.md)
 - [Design patterns AI should avoid](guides/anti-patterns.md)
 - [Comparison of six reference sites](resources/sites.md)
+- [Nine UI component and motion libraries](resources/component-libraries.md)
 - [Open-source animation repositories for AI agents](resources/animation-repos.md)
 - [Sources, scope of verification, and how to update](resources/sources.md)
 - [Landing page example](examples/landing-page.md)
@@ -61,7 +62,7 @@ Each prompt has the same shape: inputs as `{{placeholders}}`, numbered steps, a 
 
 ## Scope of verification
 
-Service information was checked on **2026-12-15**, against public pages for features, pricing, and terms. This is not a record of testing paid accounts, real generated sites, or the conversion results of individual examples. Prices and plan limits may change.
+The six-site guide was checked on **2026-12-15** and the component-library guide on **2026-12-21**, against public sources. This is not a record of testing paid accounts, real generated sites, or the conversion results of individual examples. Prices and plan limits may change.
 
 The prompts do not assume a tech stack. Screen inspection, browser, MCP, and video analysis features depend on the AI environment you run them in. When a tool is missing, leave what you could not check marked as unverified.
 

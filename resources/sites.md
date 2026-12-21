@@ -1,5 +1,7 @@
 # Six reference sites
 
+Looking for component code or motion libraries instead? See the [nine-library comparison](component-libraries.md).
+
 Checked on 2026-12-15, against public pages. I did not test real paid generation results. Prices are shown in USD and may change. Free browsing is not permission to redistribute an original asset.
 
 | Service | Role | Good for | Prompt to look at first |
