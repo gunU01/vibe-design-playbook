@@ -16,6 +16,8 @@
 
 - [Verification](https://github.com/gunU01/vibe-design-playbook/blob/main/guides/verification.md): give the agent one outcome and reuse the same offline checks locally and in CI.
 
+- [Advanced screen and code references](https://github.com/gunU01/vibe-design-playbook/blob/main/examples/originals/README.md): open the live UI first, then inspect its exact upstream source.
+
 ## Optional
 
 - [Animation tools by job](https://github.com/gunU01/vibe-design-playbook/blob/main/resources/animation-repos.md): choose native UI motion first; distinguish playback, video authoring, drawing and agent UI.

@@ -13,7 +13,7 @@ Read [AGENTS.md](AGENTS.md) or use the [repository skill](.agents/skills/vibe-de
 
 Give an agent this repository link and a short task, such as “Improve this calendar so I can find today's appointments quickly.” Provide access to the target project or screen; no form or prompt selection is required. The [purpose-first workflow](guides/from-link-to-design.md) tells the agent to identify the user task, justify visible elements, make the scoped change, and verify the result in the rendered screen.
 
-Start with the [three runnable before/after examples](examples/fixtures/purpose-first/README.md): chat, calendar, and booking. They show what was kept, rewritten, or removed and why. Use the [one-command evaluation protocol](guides/one-command-evaluation.md) to compare playbook revisions on unfamiliar tasks; the examples themselves are not a benchmark.
+Start with the [advanced original examples](examples/originals/README.md): live screens, exact upstream code, and the behavior to study. The [three before/after fixtures](examples/fixtures/purpose-first/README.md) are regression and teaching aids, not a gallery of finished product design. Use the [one-command evaluation protocol](guides/one-command-evaluation.md) to compare revisions on unfamiliar tasks.
 
 ## Shortcuts by situation
 

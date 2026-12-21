@@ -55,6 +55,7 @@ For a user-supplied social post or article, use [source intake](guides/source-in
 
 | Need | File |
 | --- | --- |
+| Advanced live screens and exact upstream source | [Advanced originals](examples/originals/README.md) |
 | Example code for a prompt | [examples/code/](examples/code/README.md), same file name as the prompt |
 | Third-party originals (reference only) | [third-party/](third-party/README.md) |
 | Order of a full redesign | [guides/workflow.md](guides/workflow.md) |

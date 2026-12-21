@@ -18,6 +18,7 @@ export PYTHONDONTWRITEBYTECODE=1
 python3 scripts/check_docs.py
 python3 scripts/test_route.py
 python3 scripts/test_read_x_embed.py
+python3 scripts/test_fetch_original_examples.py
 node --test scripts/test_tuning.cjs
 node --check examples/fixtures/purpose-first/fixture.js
 if [ "${1-}" = --webkit ]; then

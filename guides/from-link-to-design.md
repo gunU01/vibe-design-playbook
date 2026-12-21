@@ -25,7 +25,7 @@ For each heading, label, action, image, panel, badge and animation in the affect
 - **Style:** Keep project conventions that work. First resolve type, line breaks, spacing, alignment and contrast. Use a distinctive detail if it fits the service and does not compete with the next action. Neon is not forbidden; a glow that only reinforces a connected state earns its place more readily than a glowing page border.
 - **States:** Waiting, empty, failure and success must tell users what happened and what they can do. A spinner or a color alone does not do this. The action label, visible status and focus behavior must agree.
 
-Read at most one specialized prompt for the main obstacle unless the task genuinely spans more. References are optional and should change a concrete decision, not supply decorative defaults. Use the [practice fixtures](../examples/fixtures/purpose-first/README.md) to see real keep/rewrite/move/remove decisions.
+Read at most one specialized prompt for the main obstacle unless the task genuinely spans more. References are optional and should change a concrete decision, not supply decorative defaults. Open an [advanced original](../examples/originals/README.md) when you need actual screen and code together. The [practice fixtures](../examples/fixtures/purpose-first/README.md) isolate decisions for testing rather than model finished design.
 
 ## 3. Implement the job, then look at it
 
