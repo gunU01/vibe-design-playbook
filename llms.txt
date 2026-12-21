@@ -18,5 +18,6 @@
 
 ## Optional
 
+- [Animation tools by job](https://github.com/gunU01/vibe-design-playbook/blob/main/resources/animation-repos.md): choose native UI motion first; distinguish playback, video authoring, drawing and agent UI.
 - [Component library comparison](https://github.com/gunU01/vibe-design-playbook/blob/main/resources/component-libraries.md): selection by use case, stack, and license.
 - [Completion checklist](https://github.com/gunU01/vibe-design-playbook/blob/main/guides/checklist.md): evidence rather than generic quality claims.

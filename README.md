@@ -42,7 +42,7 @@ Start with the [three runnable before/after examples](examples/fixtures/purpose-
 - [Recent design case studies and their evidence](resources/design-case-studies.md)
 - [Comparison of six reference sites](resources/sites.md)
 - [Nine UI component and motion libraries](resources/component-libraries.md)
-- [Open-source animation repositories for AI agents](resources/animation-repos.md)
+- [Animation tools by job: UI, video, canvas and 3D](resources/animation-repos.md)
 - [Sources, scope of verification, and how to update](resources/sources.md)
 - [Live tuning panels for UI and 3D](guides/live-tuning.md)
 - [Runnable AI approval before/after](examples/fixtures/agent-approval/README.md)
