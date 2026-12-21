@@ -74,6 +74,7 @@ Uses only the Python 3 standard library.
 
 ```sh
 python3 scripts/check_docs.py
+python3 scripts/test_route.py
 ```
 
 It checks relative links and anchors in the documents, balanced code fences, and that the prompt catalog matches the files. It does not check whether external links are currently reachable, and it does not judge the quality of any generated UI.

@@ -2,7 +2,7 @@
 
 Source: [Aymen's Dec 20, 2026 X post](https://x.com/aymenpursue/status/2134604759067922504). The headline says eight; the body repeats number 3 and names nine distinct projects. The [official X embed](https://publish.twitter.com/oembed?url=https%3A%2F%2Ftwitter.com%2Faymenpursue%2Fstatus%2F2134604759067922504) truncates the list, so the [full-post mirror](https://teapawt.net/aymenpursue/status/2134604759067922504) was used to recover the rest. Claims about each product below come from its own documentation, not the post or mirror.
 
-Checked **2026-12-21** against public documentation, individual examples and published license pages. No paid sign-in, install, registry execution, or end-to-end interaction audit was performed. A public demo is not itself permission to copy the source or its assets.
+Checked **2026-12-21** against public documentation, individual examples and published license pages. All nine post links resolved to the official sites listed below. No paid sign-in, install, registry execution, or end-to-end interaction audit was performed. A public demo is not itself permission to copy the source or its assets.
 
 | Resource | Start with | Stack or artifact | Permission boundary |
 | --- | --- | --- | --- |
