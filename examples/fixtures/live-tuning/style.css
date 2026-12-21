@@ -1,0 +1,31 @@
+:root{color-scheme:light dark;--bg:#f8f8f3;--panel:#fff;--ink:#252925;--muted:#505750;--rule:#a2aca2;--mark:#174b3b;--on:#fff;--focus:#0059ad}
+@media(prefers-color-scheme:dark){:root{--bg:#18201c;--panel:#242f28;--ink:#f4f6ed;--muted:#c5d0c4;--rule:#8c9e92;--mark:#a9cfbc;--on:#10231a;--focus:#9ed2ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+.intro,main{max-width:70rem;margin:auto;padding:1.2rem clamp(.85rem,4vw,2.25rem)}
+h1,h2,h3,p{margin:0}
+.intro p,section p{color:var(--muted)}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:1rem;padding-top:0}
+.controls,.sample{background:var(--panel);border:1px solid var(--rule);border-radius:.8rem;padding:1rem;min-width:0}
+.examples,.controls,.sample{display:grid;gap:.8rem;align-content:start}
+.sample header,.row{display:flex;gap:.45rem .65rem;align-items:center;flex-wrap:wrap}
+.sample header{justify-content:space-between}
+.actions{justify-content:end}
+fieldset{border:1px solid var(--rule);border-radius:.6rem;margin:0 0 .65rem;padding:.6rem .75rem;min-inline-size:0}
+legend{font-weight:650;padding:0 .35rem}
+.knob{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.12rem .6rem}
+.knob input{grid-column:1/-1;width:100%;height:30px;accent-color:var(--mark);margin:0}
+.knob output{font-variant-numeric:tabular-nums;color:var(--muted)}
+button,select,input:not([type=range]){font:inherit;min-height:42px;max-width:100%;color:var(--ink);background:var(--panel);border:1px solid var(--rule);border-radius:.45rem;padding:.28rem .65rem}
+button{cursor:pointer}
+button.primary{background:var(--mark);color:var(--on)}
+button[aria-pressed=true]{border:2px solid var(--mark)}
+button:disabled{opacity:.57;cursor:default}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+#notice{min-height:1.55em}
+pre{margin:0;overflow:auto;font-size:.85rem}
+#stage{display:grid;gap:var(--card-gap);padding:var(--card-pad);border-radius:var(--card-radius);line-height:var(--card-line);border:1px solid var(--rule)}
+#stage button{justify-self:start;background:hsl(var(--card-hue) 55% 26%);color:white;border:0;transition:filter var(--card-duration)}
+#stage button:hover{filter:brightness(1.15)}
+@media(prefers-reduced-motion:reduce){#stage button{transition:none}}
+@media(max-width:740px){main{grid-template-columns:1fr}.sample header{align-items:flex-start}}

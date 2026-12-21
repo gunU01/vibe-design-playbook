@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Live design tuning · dev example</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="panel.js"></script>
+</head>
+<body>
+  <header class="intro">
+    <p>Playbook / Development only</p>
+    <h1>Live design tuning</h1>
+    <p>Adjust a draft without modifying the baseline. Export only values you've applied.</p>
+  </header>
+  <main>
+    <section class="controls" aria-labelledby="controls-title">
+      <h2 id="controls-title">Tuning panel</h2>
+      <div id="parameters"></div>
+      <div class="row">
+        <label for="preset-name">Preset name</label>
+        <input id="preset-name" maxlength="48" autocomplete="off">
+        <button type="button" id="save">Save draft preset</button>
+      </div>
+      <div class="row">
+        <label for="preset-list">Saved presets</label>
+        <select id="preset-list"><option value="">Choose a preset</option></select>
+        <button type="button" id="load" disabled>Load into draft</button>
+      </div>
+      <div class="row actions">
+        <button type="button" id="reset">Reset draft</button>
+        <button type="button" id="apply" class="primary" disabled>Apply draft</button>
+      </div>
+      <p id="notice" role="status"></p>
+    </section>
+    <div class="examples">
+      <section class="sample" aria-labelledby="preview-title">
+        <header>
+          <h2 id="preview-title">Preview</h2>
+          <button type="button" id="compare" aria-pressed="false">Compare with baseline</button>
+        </header>
+        <p id="view-label">Showing draft values.</p>
+        <article id="stage">
+          <small>Release notes · Demo workspace</small>
+          <h3>A clearer calendar</h3>
+          <p>See the time and date before the event title. No content changes as you tune the design.</p>
+          <button type="button">Preview button</button>
+        </article>
+      </section>
+      <section class="sample" aria-labelledby="export-title">
+        <h2 id="export-title">Applied values</h2>
+        <p>Copy these into your design tokens only after reviewing them. This example doesn't write to any project file.</p>
+        <pre id="export"></pre>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

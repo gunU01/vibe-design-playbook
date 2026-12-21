@@ -48,6 +48,7 @@ If several rows match, run one at a time. If none is clear, start with 02.
 | Choosing a Fontshare font | [28](prompts/28-fontshare-workflow.md) | change |
 | User picked a Footer Design example | [29](prompts/29-footer-gallery-workflow.md) | change |
 | User picked a 60fps motion to reproduce | [30](prompts/30-60fps-workflow.md) | change |
+| Repeated visual tweaks need development-only controls and A/B presets | [31](prompts/31-live-tuning-panel.md) | change |
 
 ## Other material
 

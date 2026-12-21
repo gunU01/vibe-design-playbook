@@ -37,6 +37,7 @@ TOPICS = {
     "28": ("fontshare",),
     "29": ("footer design",),
     "30": ("60fps",),
+    "31": ("live tuning", "live sliders", "control panel", "프리셋", "실시간 조정", "컨트롤 패널", "슬라이더"),
 }
 
 

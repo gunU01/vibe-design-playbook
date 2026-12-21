@@ -356,5 +356,17 @@
       "Implementation environment",
       "Target interaction"
     ]
+  },
+  {
+    "id": "31",
+    "title": "Add a live development tuning panel",
+    "group": "Tools",
+    "path": "prompts/31-live-tuning-panel.md",
+    "mode": "change",
+    "inputs": [
+      "Target",
+      "Existing controls",
+      "What to adjust"
+    ]
   }
 ]

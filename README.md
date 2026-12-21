@@ -1,7 +1,7 @@
 # Vibe Design Playbook
 
 Prompts and working guides for polishing web and app screens that were built with AI.
-It collects **30 original prompts** you can paste into Claude Code or Codex, example code for each, design improvement tips, a review checklist, notes on six reference sites, and a comparison of nine UI component and motion libraries.
+It collects **31 original prompts** you can paste into Claude Code or Codex, example code for each, design improvement tips, a review checklist, notes on six reference sites, and a comparison of nine UI component and motion libraries.
 
 This repository is not a dump of paid prompts from MotionSites or any other service. It summarizes publicly available service descriptions with sources, and the prompts were written separately for real design edits. It is not affiliated with any of the services it mentions.
 
@@ -34,7 +34,7 @@ If an existing screen feels off, check type, spacing, and information hierarchy 
 
 ## Contents
 
-- [All 30 prompts](prompts/README.md)
+- [All 31 prompts](prompts/README.md)
 - [Example code for every prompt](examples/code/README.md)
 - [Openly licensed third-party prompt originals](third-party/README.md)
 - [Workflow and tool usage](guides/workflow.md)
@@ -48,6 +48,7 @@ If an existing screen feels off, check type, spacing, and information hierarchy 
 - [Nine UI component and motion libraries](resources/component-libraries.md)
 - [Open-source animation repositories for AI agents](resources/animation-repos.md)
 - [Sources, scope of verification, and how to update](resources/sources.md)
+- [Live tuning panels for UI and 3D](guides/live-tuning.md)
 - [Runnable AI approval before/after](examples/fixtures/agent-approval/README.md)
 - [Landing page example](examples/landing-page.md)
 - [Work brief template](examples/brief-template.md)
@@ -62,7 +63,7 @@ If an existing screen feels off, check type, spacing, and information hierarchy 
 | Implementation | 15–18 | Responsive behavior, UI states, copy, imagery |
 | Motion | 19–20 | Micro-interactions, scroll and 3D decisions |
 | Review | 21–24 | Accessibility, performance, before/after, final polish |
-| Tools | 25–30 | MotionSites, Studio, CTA Gallery, Fontshare, Footer Design, 60fps |
+| Tools | 25–31 | MotionSites, Studio, CTA Gallery, Fontshare, Footer Design, 60fps, live tuning |
 
 Each prompt has the same shape: inputs as `{{placeholders}}`, numbered steps, a `Done when:` line, and a shared `Common rules:` block. Copy the whole code block into your AI tool.
 

@@ -35,5 +35,6 @@ Fill in the placeholders and run one task at a time. Diagnosis and analysis prom
 | 28 | [Choose and apply a Fontshare font](28-fontshare-workflow.md) | Tools |
 | 29 | [Apply a Footer Design example](29-footer-gallery-workflow.md) | Tools |
 | 30 | [Analyze and reproduce a 60fps motion](30-60fps-workflow.md) | Tools |
+| 31 | [Add a live development tuning panel](31-live-tuning-panel.md) | Tools |
 
 For the overall flow see [Workflow](../guides/workflow.md); for a short worked example see [Example](../examples/landing-page.md).

@@ -37,3 +37,5 @@ Keep the response brief:
 
 
 For one runnable before/after example, open the [AI approval fixture](../examples/fixtures/agent-approval/README.md). It holds the task and data constant and supplies checks that can be reused to evaluate another agent's solution.
+
+If the interaction already works and the remaining choices are visual, use the [development-only live tuning workflow](live-tuning.md) instead of iterating through chat on incremental tweaks.
