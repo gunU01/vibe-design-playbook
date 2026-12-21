@@ -1,18 +1,16 @@
 # Animation tools by job
 
-Reviewed December 21, 2026. The user-supplied list had 13 GitHub destinations; the original social-post URL was not supplied. Twelve were already in this guide. The remaining item, affectUI, was already covered in the [component guide](component-libraries.md). This page consolidates the original destinations by use case rather than duplicating them. Direct project pages, GitHub metadata, and applicable license sources were checked; no packages were installed or benchmarked.
-
 ## Choose the smallest useful tool
 
 1. **Say what users need to notice.** If the next action or state change is already clear without motion, do not add motion just because a library has a good demo. Fix wording, contrast and hierarchy first. For a simple press, focus, hover or enter/exit, start with CSS or Web Animations and reuse what the project already has.
 2. **Choose the right output.** A responsive interface, an interactive canvas, an authored animation asset and a rendered video have different runtime and accessibility requirements. A tool for one is not a replacement for the others.
 3. **Test the actual state transition.** Exercise repeated input, interruption, cancellation and reduced motion where relevant. Keep the final state and keyboard input working; convey changes through text or semantics as well as motion. For a canvas, retain keyboard and accessible alternatives for meaningful controls and content. See [small motion](../prompts/19-micro-interactions.md), [accessibility](../prompts/21-accessibility.md), and [performance](../prompts/22-performance.md).
 
-## Tools in the supplied list
+## Tools by purpose
 
 | Project | Use it for | A reason not to reach for it |
 | --- | --- | --- |
-| [Shifty](https://github.com/jeremyckahn/shifty) | Interpolate application-controlled values with tween timing. MIT. | Not a component library. The repository's speed claim was not independently benchmarked. |
+| [Shifty](https://github.com/jeremyckahn/shifty) | Interpolate application-controlled values with tween timing. MIT. | Not a component library. |
 | [Ola](https://github.com/franciscop/ola) | Smooth a numeric display whose target changes repeatedly, such as a chart cursor. MIT. | Never make the interpolated display the source of truth. A status change or accessible numeric value should still update correctly. |
 | [TweenJS](https://github.com/CreateJS/TweenJS) | Maintain existing CreateJS property tweens and chained steps. MIT. | Its [GitHub v1.0.0 release](https://github.com/CreateJS/TweenJS/releases/tag/1.0.0) dates to 2017. Review package activity before using it for a new interface. |
 | [Motion](https://github.com/motiondivision/motion) | Springs, gestures, shared layout and complex transitions when the project's existing stack fits. MIT core; Motion+ is separate. | Do not add it for a single fade. In React, [reduced-motion handling](https://motion.dev/docs/react-accessibility) can preserve opacity; verify the actual effect when motion is reduced. |
@@ -26,7 +24,7 @@ Reviewed December 21, 2026. The user-supplied list had 13 GitHub destinations; t
 | [LUME](https://github.com/lume/lume) | Browser 3D expressed with custom elements when depth supports a real task. MIT. | Do not start here for a normal dashboard or chat. Verify the exact package version and rendering requirements; GitHub releases may differ from package publications. |
 | [affectUI](https://github.com/flohoeller/affectui) | Existing React projects missing user-facing agent traces, tool states, handoffs or approvals. | Components, not a general animation engine. The [public source](https://github.com/flohoeller/affectui/blob/main/LICENSE) is MIT; consult the [component guide](component-libraries.md) for Pro and stack constraints. An approval panel does not enforce the approval itself. |
 
-## Related tools already in the playbook
+## Related tools
 
 - [gifenc](https://github.com/mattdesl/gifenc): GIF encoding, not motion authoring. MIT.
 - [Blender](https://github.com/blender/blender): author and render 3D assets outside the app. See the [Blender license](https://www.blender.org/about/license/) before distributing program code.
