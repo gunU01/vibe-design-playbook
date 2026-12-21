@@ -9,6 +9,10 @@ These are upstream examples selected for specific behavior. Open the screen firs
 | [BoardUI Calendar](https://www.boardui.com/components/calendar). In **Preview**, switch months and open a sample event. | The provider's **Pro** license unlocks the component's full source. [License](https://www.boardui.com/license). | The grid keeps short event rows; a selected event opens details without turning the entire grid into an event editor. | Official preview only: month switch and event details. The source was not obtained or built locally. |
 | [affectUI Approval Card](https://www.affectui.com/components/approval-card). Inspect the requested action and decision controls. | Public usage snippet and props are on the provider's page; full source is **Pro**. | Review useful action context and the pending, approved and denied states separately. Visual approval is not permission enforcement on the server. | Official preview only. Decision controls were disabled in the public view. No local source or interaction pass. |
 
+## Find an existing local copy before opening links
+
+`python3 scripts/find_local_source.py --query "command menu search"` returns up to four candidate paths in the local archive if present. Then use `--read <relative path> --needle <literal>` to read at most 40 lines by default. This is for agents to run on the machine holding the archive. It does not call the web, install a package, or read an entire checkout into the conversation. No cache on another machine is not a reason to pretend the file exists there.
+
 ## Get the exact public source for a local review
 
 The maintainer or its agent can request the public Kobra registry and pinned Konva documentation in one operation:
