@@ -1,0 +1,45 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--paper:#f6f6f0;--ink:#191d17;--sub:#4c5549;--line:#bbc5b6;--accent:#204f39}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.48 system-ui,sans-serif}
+.fixture-head{display:flex;justify-content:space-between;gap:.4rem 1.25rem;flex-wrap:wrap;padding:.45rem max(1rem,calc((100% - 66rem)/2));border-bottom:1px solid var(--line);background:#fff}
+.fixture-head nav{display:flex;flex-wrap:wrap;gap:.1rem .65rem}
+.fixture-head a{padding:.55rem .15rem;display:block;color:#3a453b;text-decoration-thickness:1px;text-underline-offset:.28em}
+.fixture-head a[aria-current]{color:var(--ink);font-weight:750;text-decoration-thickness:2px}
+main{max-width:52rem;margin:0 auto;padding:clamp(1.6rem,6vw,4rem) 1.15rem 3rem}
+.surface{border-top:2px solid var(--ink);padding-top:1.25rem}
+main[data-case=chat]{max-width:38rem;--accent:#1b3b51}
+main[data-case=booking]{max-width:45rem;--accent:#6c4126}
+h1,h2,p,ul{margin:0} h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.06;font-weight:720;letter-spacing:-.028em}
+.context{color:var(--sub);margin:.55rem 0 .25rem}
+.actions,.inline{display:flex;align-items:start;gap:.5rem;flex-wrap:wrap;margin:1rem 0}
+button,input{font:inherit;min-height:44px}
+button{padding:.55rem .85rem;border-radius:.3rem;border:1px solid var(--accent);background:var(--accent);color:#fff;font-weight:650;cursor:pointer}
+button.secondary{background:transparent;color:var(--ink);border-color:var(--line)}
+button:disabled{opacity:.53;cursor:default}
+button:not(:disabled):hover{filter:brightness(1.12)}
+input:not([type=radio]){padding:.52rem .62rem;flex:1 1 10rem;min-width:0;border:1px solid #687466;border-radius:.3rem;color:var(--ink);background:#fff}
+label{font-weight:630}
+form{margin-top:1.15rem}
+.inline{margin:.36rem 0 0}
+fieldset{min-width:0;border:0;padding:0;margin:.3rem 0 1rem}
+legend{font-weight:720;padding:0;margin-bottom:.4rem}
+.slot{display:inline-flex;align-items:center;gap:.45rem;padding:0 .75rem;min-height:44px;background:#fff;border:1px solid var(--line);margin:.12rem .25rem .18rem 0;border-radius:.3rem}
+.slot:has(:checked){border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.slot input{min-height:0;accent-color:var(--accent)}
+ul{padding:0;list-style:none}
+.agenda-row{display:grid;grid-template-columns:3.8rem 1fr;gap:.5rem}
+.agenda-row time{font-variant-numeric:tabular-nums;color:var(--sub)}
+li{border-bottom:1px solid var(--line);padding:.65rem 0;overflow-wrap:anywhere}
+[role=status]:not(:empty){padding:.65rem 0;color:var(--sub)}
+:focus-visible{outline:2px solid #185da1;outline-offset:3px}
+[hidden]{display:none!important}
+
+/* The baseline retains the same working controls, while adding clutter. */
+[data-view=before]{--paper:#f5f1ff;--accent:#6234ae}
+[data-view=before] main{--accent:#6234ae}
+[data-view=before] .promo{padding:1.2rem;background:linear-gradient(115deg,#e0c6ff,#c4dcff);margin-bottom:1rem;border-radius:1.35rem}
+[data-view=before] .promo p{font-size:.75rem;font-weight:800;letter-spacing:.14em;color:#4c287d}
+[data-view=before] .promo strong{font-size:clamp(1.25rem,4vw,2rem)}
+[data-view=before] .surface{background:white;border:1px solid #d8cdea;border-radius:1.25rem;padding:clamp(.9rem,4vw,1.7rem);box-shadow:0 10px 35px #53358b1a}
+[data-view=before] button{border-radius:1rem}
+[data-view=before] .extra{margin-top:.5rem;color:var(--sub)}
