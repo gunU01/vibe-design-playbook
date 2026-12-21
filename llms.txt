@@ -4,6 +4,7 @@
 
 ## Start here
 
+- [Link-only design workflow](https://github.com/gunU01/vibe-design-playbook/blob/main/guides/from-link-to-design.md): identify a real screen, diagnose, edit within scope, and verify.
 - [Agent instructions](https://github.com/gunU01/vibe-design-playbook/blob/main/AGENTS.md): workflow, read/write boundary, and routing table.
 - [Prompt catalog](https://raw.githubusercontent.com/gunU01/vibe-design-playbook/main/prompts/catalog.json): IDs, files, modes, and required inputs.
 - [Local prompt router](https://github.com/gunU01/vibe-design-playbook/blob/main/scripts/route.py): one bounded result for a natural-language cue or prompt ID.

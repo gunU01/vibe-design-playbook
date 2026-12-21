@@ -11,6 +11,8 @@ Read [AGENTS.md](AGENTS.md) or use the [repository skill](.agents/skills/vibe-de
 
 ## Quick start
 
+For “improve this screen” with just this repository as a reference, follow the [link-only design workflow](guides/from-link-to-design.md). It works from an accessible target and keeps discovery, editing, and verification separate.
+
 1. Fill in the inputs of the [work brief](prompts/01-project-brief.md).
 2. Use the [current-screen audit](prompts/02-design-audit.md) to pick the problems to fix first.
 3. Run the [reference analysis](prompts/03-reference-analysis.md), then run one prompt for the area you need.
@@ -41,6 +43,7 @@ If an existing screen feels off, check type, spacing, and information hierarchy 
 - [Design improvement tips](guides/design-tips.md)
 - [Completion checklist](guides/checklist.md)
 - [Design patterns AI should avoid](guides/anti-patterns.md)
+- [Recent design case studies and their evidence](resources/design-case-studies.md)
 - [Comparison of six reference sites](resources/sites.md)
 - [Nine UI component and motion libraries](resources/component-libraries.md)
 - [Open-source animation repositories for AI agents](resources/animation-repos.md)

@@ -4,6 +4,8 @@ This repository holds prompts for improving web and app screens. If you are an A
 
 ## How to use
 
+For a general design edit, follow the [link-only workflow](guides/from-link-to-design.md): identify the target, diagnose one obstacle, apply a scoped change, and verify it. For one clearly scoped request, route straight to the relevant prompt.
+
 1. Use python3 scripts/route.py --query followed by a short task phrase, or match the task to one row below. Read only the selected file. Do not load the whole repository.
 2. Follow the `text` block in the file, including its `Common rules:`.
 3. Fill each `{{placeholder}}` from the user's request and their project. Ask only for what you cannot find and what would change the result. Never invent product facts.
