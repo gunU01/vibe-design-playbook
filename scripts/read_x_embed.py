@@ -87,6 +87,27 @@ def evidence(input_url, payload):
     }
 
 
+QUICK_CHARS = 640
+QUICK_ANCHORS = 6
+
+
+def quick_view(record):
+    """Bound the display without reclassifying the source, or opening its links."""
+    body = record["body_as_displayed"]
+    links = record["anchors_as_returned"]
+    # Control characters can hide or alter terminal output. Full mode keeps original wording.
+    preview = "".join(ch for ch in body[:QUICK_CHARS] if ch.isprintable() or ch in "\n\t")
+    return {
+        "post_id": record["post_id"],
+        "body_coverage": record["body_coverage"],
+        "verbatim_opening": preview,
+        "display_cut": len(body) > QUICK_CHARS,
+        "anchors_unverified": [href for href in links[:QUICK_ANCHORS] if len(href) <= 360],
+        "anchor_count": len(links),
+        "media_reviewed": False,
+    }
+
+
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         return None
@@ -95,6 +116,7 @@ class NoRedirect(HTTPRedirectHandler):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("url")
+    parser.add_argument("--quick", action="store_true", help="show only a bounded opening and unverified anchors")
     args = parser.parse_args()
     try:
         canonical, _ = canonicalize(args.url)
@@ -111,7 +133,10 @@ def main():
     except (URLError, OSError, ValueError, KeyError, TypeError, AttributeError) as error:
         print(f"X embed unavailable or unverified: {error}", file=sys.stderr)
         return 1
-    print(json.dumps(result, ensure_ascii=False, indent=2))
+    if args.quick:
+        print(json.dumps(quick_view(result), ensure_ascii=False, separators=(",", ":")))
+    else:
+        print(json.dumps(result, ensure_ascii=False, indent=2))
     return 0
 
 

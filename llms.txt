@@ -12,7 +12,7 @@
 
 - [Purpose-first comparisons](https://github.com/gunU01/vibe-design-playbook/blob/main/examples/fixtures/purpose-first/README.md): three runnable before/after flows with reasons for keeping or removing elements.
 
-- [Source intake](https://github.com/gunU01/vibe-design-playbook/blob/main/guides/source-intake.md): read original content, label coverage, and verify linked evidence independently.
+- [Source intake](https://github.com/gunU01/vibe-design-playbook/blob/main/guides/source-intake.md): classify the usable result, read only enough to decide, and return original wording separately when requested.
 
 - [Verification](https://github.com/gunU01/vibe-design-playbook/blob/main/guides/verification.md): give the agent one outcome and reuse the same offline checks locally and in CI.
 
