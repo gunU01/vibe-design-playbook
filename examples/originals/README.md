@@ -1,17 +1,17 @@
 # Advanced originals: screen first
 
-These are upstream examples selected for specific behavior. Open the screen first, then read the exact upstream code, then decide what is worth using. This directory is separate from the playbook's synthetic interaction tests.
+Start with the local implementation. The links below are for a person to try the interactive screen, not for an agent to verify sources on routine tasks.
 
-| Try the live screen | Exact upstream code | Look for | What was tested |
-| --- | --- | --- | --- |
-| [Kobra Command Menu](https://kobra.systems/components/command-menu). Click **Open command menu**; type a query and open a nested command. | [Official registry JSON](https://kobra.systems/r/command-menu.json) supplies the component, filter and CSS rules. The interactive page also has TSX and CSS tabs. | The result panel changes height as the result set changes; a nested level doesn't feel like opening a new screen. Study search, empty state and dismissal together. | Built the public registry code without editing it, with a small local host for theme and icon wiring. Tested Ctrl+K, empty results, nested navigation, Escape and 390px layout. |
-| [Konva Select and Transform](https://konvajs.org/docs/select_and_transform/Basic_demo.html). Pick **Vanilla**, **React** or **Vue**, then select two shapes, drag, resize or rotate. | [Canonical docs source at a pinned commit](https://github.com/konvajs/site/blob/0f363d58aec583ef13f6b0339d5660f75b7e32d4/content/docs/select_and_transform/01_Basic_demo.mdx) contains the three versions. | Separate the selection rectangle from the transform handles. Test single selection, modifier selection and drag-to-select rather than copying the demo's colors. | Built and ran all three variants. Verified modifier and marquee selection, clear, drag, resize and rotate in Chromium. |
-| [BoardUI Calendar](https://www.boardui.com/components/calendar). In **Preview**, switch months and open a sample event. | The provider's **Pro** license unlocks the component's full source. [License](https://www.boardui.com/license). | The grid keeps short event rows; a selected event opens details without turning the entire grid into an event editor. | Official preview only: month switch and event details. The source was not obtained or built locally. |
-| [affectUI Approval Card](https://www.affectui.com/components/approval-card). Inspect the requested action and decision controls. | Public usage snippet and props are on the provider's page; full source is **Pro**. | Review useful action context and the pending, approved and denied states separately. Visual approval is not permission enforcement on the server. | Official preview only. Decision controls were disabled in the public view. No local source or interaction pass. |
+| Try the screen | Local code path | What to study |
+| --- | --- | --- |
+| [Kobra Command Menu](https://kobra.systems/components/command-menu) | `curated/kobra-free/command-menu/source/components/ui/command-menu.tsx` and the nearby filter | Search, empty results, level changes, and Escape. Tested nested commands and 390px layout. |
+| [Konva Select and Transform](https://konvajs.org/docs/select_and_transform/Basic_demo.html) | `curated/konva-transformer/` (Vanilla, React, Vue) | Select one or many shapes, drag, resize, rotate. All three versions were tested. |
+| [BoardUI Calendar](https://www.boardui.com/components/calendar) | Full calendar component is Pro; free date components are in the BoardUI folder | Month change, dense dates, and event detail. Official preview only for the Pro component. |
+| [affectUI Approval Card](https://www.affectui.com/components/approval-card) | Approval Card is Pro; free components are in the affectUI folder | Action context and decision states. Its public preview did not enable the decision buttons. |
 
-## Find an existing local copy before opening links
+## Read one local implementation
 
-`python3 scripts/find_local_source.py --query "command menu search"` returns up to four candidate paths in the local archive if present. Then use `--read <relative path> --needle <literal>` to read at most 40 lines by default. This is for agents to run on the machine holding the archive. It does not call the web, install a package, or read an entire checkout into the conversation. No cache on another machine is not a reason to pretend the file exists there.
+`python3 scripts/find_local_source.py --query "command menu search"` returns up to four paths. Use `--read <relative path> --needle <literal>` to read only the relevant lines. An agent with a suitable local match should not open any web pages. Check the selected item's local license before reusing code, not as a separate browsing pass.
 
 ## Get the exact public source for a local review
 
