@@ -16,6 +16,20 @@ Checked **2026-12-21** against public documentation, individual examples and pub
 | [Transitions.dev](https://transitions.dev/) | [Motion skills](https://transitions.dev/skill.html) or [MCP documentation](https://transitions.dev/mcp.html) for one transition, such as menu open/close | Web motion recipes, a builder, and editor integrations; distinguish CSS and React variants | [MIT core and separately licensed Pro](https://transitions.dev/pro.html). The [source license](https://github.com/Jakubantalik/transitions-dev/blob/main/LICENSE) does not grant rights to paid recipes. |
 | [Arc UI](https://uiarc.dev/) | [Plain-text docs index](https://uiarc.dev/llms.txt) for prerequisites, per-item Markdown, shared tokens and registry entries | React/shadcn components and blocks; shared motion and foundation files | [Free MIT; Pro separately licensed](https://uiarc.dev/license). Check the diff for shared token files and treat Pro tokens as credentials. |
 
+## Five more from a second post
+
+Source: [jackluos's Dec 21, 2026 X post](https://x.com/jackluos3lpo/status/2134911869416808690). It names six; Libraries.dev is already in the table above. Checked **2026-12-22**: each site responded, and licenses were read from the public repository where stated. Component pages and registry installs were not tested.
+
+| Resource | Borrow | Permission boundary |
+| --- | --- | --- |
+| [React Bits](https://reactbits.dev/) | Text, background, and interaction effects | [MIT + Commons Clause](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md): use inside an app or site, but check the terms before redistributing components. |
+| [Aceternity UI](https://ui.aceternity.com/) | Showpiece web components | License not checked. Read the terms of the exact item before copying. |
+| [Motion Primitives](https://motion-primitives.com/) | Micro-interactions | [Repository](https://github.com/ibelick/motion-primitives) is MIT. |
+| [Cult UI](https://cult-ui.com/) | Interactive components | [Repository](https://github.com/nolly-studio/cult-ui) is MIT. |
+| [Animate UI](https://animate-ui.com/) | Animated components | [MIT + Commons Clause](https://github.com/imskyleen/animate-ui/blob/main/LICENSE.md). |
+
+Pick one component for one place that needs it, and give the agent its exact page. Stacking effects produces the look described in [design patterns to avoid](../guides/anti-patterns.md).
+
 ## Pick by problem, not by screenshot
 
 - **AI approval or tool status:** compare affectUI or Kobra for a single interaction; consider BoardUI or Arc UI when a coherent multi-screen system is the actual missing piece. An approval layout does not enforce authorization. Distinguish proposed, running, succeeded, failed and cancelled; sensitive operations still need app-side permission checks.
