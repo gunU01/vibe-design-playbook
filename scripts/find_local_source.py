@@ -90,12 +90,26 @@ def candidates(root, groups):
     return sorted(found, key=lambda entry: (-entry[0], len(entry[1]), entry[1]))
 
 
+def demo_cards(root, groups, limit=2):
+    """Hand-written cards for runnable demos, matched on title and keywords."""
+    scored = []
+    for path in sorted((root / "demos").glob("*.md")):
+        if path.name == "README.md" or path.is_symlink():
+            continue
+        head = set(words(" ".join(read_code(path)[:3])))
+        matches = sum(any(x in head for x in g) for g in groups)
+        if matches:
+            scored.append((-matches, path.relative_to(root).as_posix()))
+    return [rel for _, rel in sorted(scored)[:limit]]
+
+
 def local_path(root, name):
     if not name or Path(name).is_absolute() or ".." in Path(name).parts:
         raise ValueError("use a relative filename from search results")
     path = root / name
     safe = path.resolve(strict=True)
-    if not safe.is_relative_to(root) or safe != path or path.suffix.lower() not in EXTENSIONS:
+    card = path.parent == root / "demos" and path.suffix == ".md"
+    if not safe.is_relative_to(root) or safe != path or not (card or path.suffix.lower() in EXTENSIONS):
         raise ValueError("not a regular source path inside the archive")
     if any(p.startswith(".") for p in path.relative_to(root).parts):
         raise ValueError("hidden files are not eligible")
@@ -133,7 +147,9 @@ def main():
         if not root.is_dir() or not (root / "manifest.json").is_file():
             raise ValueError("local source archive not found; no web or install action was taken")
         if args.query:
-            results = spread(candidates(root, query_terms(args.query)), args.limit)
+            groups = query_terms(args.query)
+            results = demo_cards(root, groups) + spread(candidates(root, groups), args.limit)
+            results = results[:args.limit]
             if not results:
                 print("No matching local source files.")
             for item in results:
