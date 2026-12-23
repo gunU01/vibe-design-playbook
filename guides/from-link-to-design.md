@@ -8,7 +8,7 @@ Read the target's instructions and design system. Open the actual screen if poss
 
 > **Who** is here, **what** they came to finish, **what state** they are in, and **what must not change**.
 
-Identify the first meaningful action. Infer reversible choices from the project; mark assumptions. Ask only when the target is missing or the answer would change the product or scope. Never invent features, evidence, terms, or results.
+Identify the first meaningful action. Infer reversible choices from the project; mark assumptions. Ask only when the target is missing or the answer would change the product or scope. Never invent features, evidence, terms, or results. For an edit request on a project with no design system, write a [short DESIGN.md](design-md.md) first.
 
 | Screen | What earns priority | What can wait |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ For an actual design edit:
 
 1. Capture or inspect a baseline at a narrow and a wide viewport when available.
 2. Render the edit at the same sizes and follow the primary action through a changed state and a recovery or empty state. Check keyboard use and any changed status, focus or reduced-motion behavior.
-3. Inspect what a person sees first; check labels, awkward wraps, optical alignment, noisy controls and competing emphasis. Fix at least one observed issue if there is one, then render the affected state again. Do not invent a problem to satisfy this step.
+3. Open the screenshot and read it; code alone does not show a button word split across lines (for Korean text, start with `word-break: keep-all`). Inspect what a person sees first; check labels, awkward wraps, optical alignment, noisy controls and competing emphasis. Fix at least one observed issue if there is one, then render the affected state again. Do not invent a problem to satisfy this step.
 4. If runtime or visual access is missing, do what can be verified in code and state the exact limitation. A passing link check, DOM query or screenshot capture alone is not a visual quality verdict.
 
 Use the target project’s existing checks. For changes to this playbook, run the [shared repository check](verification.md).

@@ -60,6 +60,7 @@ For a supplied link, use [link intake](guides/source-intake.md): decide whether 
 | Advanced live screens and exact upstream source | [Advanced originals](examples/originals/README.md) |
 | Example code for a prompt | [examples/code/](examples/code/README.md), same file name as the prompt |
 | Third-party originals (reference only) | [third-party/](third-party/README.md) |
+| Design rules for a project that has none | [guides/design-md.md](guides/design-md.md) |
 | Order of a full redesign | [guides/workflow.md](guides/workflow.md) |
 | Final check of a screen | [guides/checklist.md](guides/checklist.md) |
 | Patterns that make a screen look generated | [guides/anti-patterns.md](guides/anti-patterns.md) |
