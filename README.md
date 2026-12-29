@@ -1,7 +1,10 @@
 # Vibe Design Playbook
 
-Prompts and working guides for polishing web and app screens that were built with AI.
-It collects **31 original prompts** you can paste into Claude Code or Codex, example code for each, design improvement tips, a review checklist, notes on six reference sites, and a comparison of nine UI component and motion libraries.
+**31 copy-paste prompts for fixing UIs that look AI-made.** Use them with Claude Code or Codex to polish color, type, spacing, motion and more.
+
+AI-built screens often share the same defaults: purple gradients, cards inside cards, a tiny uppercase label above every heading. Banning one only moves the agent to the next default, so the [list of patterns to avoid](guides/anti-patterns.md) also says what to use instead.
+
+Each prompt comes with example code. The repository also has design tips, a review checklist, notes on six reference sites, and a comparison of nine UI component and motion libraries.
 
 This repository is not a dump of paid prompts from MotionSites or any other service. It summarizes publicly available service descriptions with sources, and the prompts were written separately for real design edits. It is not affiliated with any of the services it mentions.
 
