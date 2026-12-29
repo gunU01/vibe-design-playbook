@@ -4,6 +4,9 @@
 
 ## Start here
 
+- [Claude Code and Codex explorer skill](https://github.com/gunU01/vibe-design-playbook/blob/main/guides/agent-skills.md): install host-specific read-only discovery skills and find only the necessary prompt, guide or example.
+- [Bounded local document explorer](https://github.com/gunU01/vibe-design-playbook/blob/main/scripts/explore.py): query, list and section-read documentation from any current directory.
+
 - [Link-only design workflow](https://github.com/gunU01/vibe-design-playbook/blob/main/guides/from-link-to-design.md): identify a real screen, diagnose, edit within scope, and verify.
 - [Agent instructions](https://github.com/gunU01/vibe-design-playbook/blob/main/AGENTS.md): workflow, read/write boundary, and routing table.
 - [Prompt catalog](https://raw.githubusercontent.com/gunU01/vibe-design-playbook/main/prompts/catalog.json): IDs, files, modes, and required inputs.

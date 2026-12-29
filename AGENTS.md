@@ -13,6 +13,10 @@ This repository holds prompts for improving web and app screens. If you are an A
 
 **For a tightly scoped request**, match one row below or run `python3 scripts/route.py --query` with a short task phrase. Read the selected prompt, resolve its placeholders from actual evidence, and check its `Done when:` line. If no row clearly fits, start from the purpose-first workflow or the audit prompt. The router supplies a technique, not a substitute for the screen's purpose.
 
+## Explore this repository
+
+For requests to find material in this playbook, use the host-specific `vibe-design-explorer` skill or `python3 scripts/explore.py --query "<need>"` from this checkout. The helper works from any cwd when called by its absolute path. Read the selected result with `--read <path>` and optionally a known `--section`. It returns bounded documentation and remains analyze-only; a result does not authorize edits or execution. See [explorer setup](guides/agent-skills.md). Keep the existing review skill for actual screen audits and authorized design edits.
+
 ## Route the task
 
 | When | Prompt | Mode |

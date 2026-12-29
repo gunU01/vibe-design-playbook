@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vibe Design Explorer"
+  short_description: "Find focused playbook prompts, guides and examples"
+  default_prompt: "Use $vibe-design-explorer to find the playbook guidance that fits my UI task."
+policy:
+  allow_implicit_invocation: true

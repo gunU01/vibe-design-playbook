@@ -9,6 +9,19 @@ This repository is not a dump of paid prompts from MotionSites or any other serv
 
 Read [AGENTS.md](AGENTS.md) or use the [repository skill](.agents/skills/vibe-design-review/SKILL.md). The offline [router](scripts/route.py) picks one prompt from [the catalog](prompts/catalog.json) and defaults to analysis. [llms.txt](llms.txt) is the short discovery index.
 
+## Claude Code and Codex explorer skill
+
+Use the separate **vibe-design-explorer** skill to find prompts, guides, examples and source notes without reading the entire repository. Claude Code uses `/vibe-design-explorer`; Codex uses `$vibe-design-explorer`. Both can also select the skill for a matching repository-discovery request.
+
+Preview personal installation from a trusted local checkout, then apply it:
+
+```sh
+python3 scripts/install_explorer.py
+python3 scripts/install_explorer.py --apply
+```
+
+The installer links the host-specific skills into `~/.claude/skills` and `~/.agents/skills`, refuses to overwrite existing skills, and performs no download or host configuration changes. Local updates are visible through those links. See [installation, examples and limits](guides/agent-skills.md).
+
 ## Quick start
 
 Give an agent this repository link and a short task, such as “Improve this calendar so I can find today's appointments quickly.” Provide access to the target project or screen; no form or prompt selection is required. The [purpose-first workflow](guides/from-link-to-design.md) tells the agent to identify the user task, justify visible elements, make the scoped change, and verify the result in the rendered screen.

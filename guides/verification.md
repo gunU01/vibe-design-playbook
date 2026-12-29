@@ -15,7 +15,7 @@ For example: “Make the selected day and its appointments unmistakable on the c
 
 | Check | What it proves | What it does not prove |
 | --- | --- | --- |
-| `sh scripts/check.sh` | Local links and catalog; routing; offline X embed parsing; local source boundaries and optional exact-file digest checks; tuning state and demo script syntax | Live link availability, visual quality, or real third-party integration |
+| `sh scripts/check.sh` | Local links and catalog; routing; offline X embed parsing; local source boundaries and optional exact-file digest checks; bounded explorer and collision-safe skill installation; tuning state and demo script syntax | Live link availability, visual quality, or real third-party integration |
 | `sh scripts/check.sh --webkit` | Also exercises approval and purpose-first flows in isolated macOS WebKit | Human preference, full browser coverage, or assistive-technology conformance |
 | [Pull-request and main workflow](../.github/workflows/check.yml) | Executes the same portable check in GitHub Actions without an application secret | Whether branch protection is configured to require the check |
 | [One-command evaluation](one-command-evaluation.md) | A method to compare revisions against unseen tasks with reviewers | A result until that evaluation has actually been run |
@@ -27,3 +27,9 @@ No global hooks, Claude permission mode, or cloud settings are installed by this
 `python3 scripts/test_find_local_source.py` uses temporary fixtures to check demo-directory symlinks, file and parent replacement after validation, FIFO rejection without waiting, malformed or link-based manifests, unverified-source notices, and exact-file digest success and mismatch. It also retains search, text and size-limit coverage. These tests run in the default offline command and CI; they perform no external downloads and do not execute third-party source.
 
 These checks establish reader behavior for the exercised cases. They do not authenticate every record in a local archive or turn untrusted source code into safe executable code. No UI fixture changed in this hardening, so the macOS WebKit suite is not required for this change.
+
+## Explorer skill checks
+
+`python3 scripts/test_explore.py` checks Korean discovery, guide and code-example selection, unknown topics, bounded listing and reads, section boundaries including fenced examples, path rejection, and operation from an unrelated cwd. `python3 scripts/test_install_explorer.py` installs both host skills into temporary profiles, runs their real helpers from another directory, repeats installation, and verifies existing skills are preserved before any install occurs. Both suites run in the default offline check and CI.
+
+The host-specific SKILL.md files can also be checked using the host's skill validator. Metadata validation and helper tests do not prove live LLM selection or response quality. Discovery in a running Claude Code or Codex session can depend on host refresh and trust settings; start a new session if the skill is missing. No product UI changed, so WebKit fixture tests are not required for this addition.
