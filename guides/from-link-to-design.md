@@ -8,7 +8,7 @@ Read the target's instructions and design system. Open the actual screen if poss
 
 > **Who** is here, **what** they came to finish, **what state** they are in, and **what must not change**.
 
-Identify the first meaningful action. Infer reversible choices from the project; mark assumptions. Ask only when the target is missing or the answer would change the product or scope. Never invent features, evidence, terms, or results. For an edit request on a project with no design system, write a [short DESIGN.md](design-md.md) first.
+For a flow with several steps, [map the user journey](user-journey.md) first. Identify the first meaningful action. Infer reversible choices from the project; mark assumptions. Ask only when the target is missing or the answer would change the product or scope. Never invent features, evidence, terms, or results. For an edit request on a project with no design system, write a [short DESIGN.md](design-md.md) first.
 
 | Screen | What earns priority | What can wait |
 | --- | --- | --- |

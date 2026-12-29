@@ -22,6 +22,7 @@ PATTERNS = {
     'reference': ('third-party/README.md', 'third-party/*/*.md'),
 }
 CUES = {
+    'guides/user-journey.md': ('사용자 여정', '여정 지도', 'user journey', '회원가입 흐름', '페르소나', 'persona'),
     'guides/design-md.md': ('design.md', '디자인 규칙', '디자인 양식'),
     'guides/agent-skills.md': ('스킬', 'skill', '설치', 'install', 'claude', 'codex'),
     'guides/source-intake.md': ('링크 수집', '원문', 'source intake'),
