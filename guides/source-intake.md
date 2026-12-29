@@ -7,7 +7,7 @@ Use this when the user sends a post, article, clip, resource list, or code link.
 | User wants | Do first | Stop when |
 | --- | --- | --- |
 | Shares a link during code collection | Identify whether it points to local code, public code, a live preview, a prompt, or an image/video gallery. | You can tell what is usable in the current stack and whether there is anything new to save. A gallery is not a failed code download. |
-| Wants to apply a design | Search the local code for the actual behavior, not the article title; inspect the target project. | One suitable implementation and its applicable local terms are enough. Do not open upstream links to confirm what you already have. |
+| Wants to apply a design | Search the local code for the actual behavior, not the article title; inspect the target project. | One suitable implementation with established source, version, integrity and applicable terms is enough. If those are missing, conflicting or changed, check the original or a trusted record within authorized access, or report the gap. Local-first does not restrict security review. |
 | Wants to run or compare examples | Use the exact public code and a small isolated harness, or test the provider's actual demo separately. | Record what worked and whether you ran local code, the public demo, or only inspected a recording. Do not turn a screenshot into a test result. |
 | Wants exact original wording | Retrieve only the requested part directly and preserve wording and order where permitted. | You have the relevant original passage, or can name the exact gap. Do not replace a missing passage with a synthesis. |
 
