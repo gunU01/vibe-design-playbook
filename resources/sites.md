@@ -13,6 +13,23 @@ Checked on 2026-12-15, against public pages. I did not test real paid generation
 | [MotionSites Studio](https://studio.motionsites.ai/) | AI design editing and code export | Adapting a chosen design to your brand | [26](../prompts/26-studio-customization.md) |
 | [60fps](https://60fps.design/) | Real-app interaction examples | Analyzing state transitions and motion | [30](../prompts/30-60fps-workflow.md) |
 
+## Galleries and tools
+
+Checked on 2026-12-31: front page text only. I did not sign up, buy or test anything, and did not read the terms. A gallery entry is a reference, not permission to copy it.
+
+| Site | What the front page offers | Use it for |
+| --- | --- | --- |
+| [Recent](https://recent.design/) (godly.website redirects here) | Design inspiration: web, interface, branding, motion | Visual reference |
+| [Landdding](https://landdding.com/) | Daily gallery of landing pages and templates | Landing page layout |
+| [The Internet Designs](https://theinternetdesigns.com/) | UI inspiration collected from X and Pinterest | Interfaces, dashboards, mobile screens |
+| [motionin.design](https://motionin.design/) | Interactive web sections with copyable prompts, free and paid | Scroll and motion ideas |
+| [Neat Icons](https://neaticons.com/) | Icons in six styles with hover motion; 201 free, full set $49 | A consistent icon set |
+| [Pomelo](https://www.pomelo.app/) | AI design tool that starts from references you pick | Browsing what others made |
+| [Shotreel](https://shotreel.app/) | Turns images into looping videos; account needed to export | Presenting screenshots |
+| [Modulify](https://modulify.ai/) | AI website and app builder | Generating a draft |
+| [Wedoflow](https://www.wedoflow.com/) | Paid Webflow templates | Webflow projects |
+| [Wonderlist](https://wonderlist.design/) | Paid Figma website designs | Figma starting points |
+
 ## Reading social reference lists
 
 See the [verified Max/Muse resource map](max-muse-reference-map.md) for seven references organized by design task, and [source intake](../guides/source-intake.md) for how the original was recovered and checked.
